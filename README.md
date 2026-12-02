@@ -3,8 +3,7 @@
 A technical portfolio documenting practical work in **network infrastructure, Windows administration concepts, IT support operations, troubleshooting, automation, and network engineering tools**.
 
 🌐 **Live portfolio:** https://mohamed-ali-tijani.vercel.app  
-📄 **CV — Systems & Networks:** [Open the targeted CV](cv-systemes-reseaux.html)  
-📄 **General CV:** https://mohamed-ali-tijani.vercel.app/cv.html
+📄 **CV — Systems & Networks:** [View my CV](cv.html)
 
 ## Professional direction
 
@@ -20,6 +19,7 @@ The projects below are personal labs, prototypes, and demonstrations. Their envi
 | Web development | [Northstar IT](https://github.com/Medalitijani/northstar-it-business-website) | Responsive multilingual website prototype for a fictional IT services brand | HTML5, CSS3, JavaScript, Netlify Functions |
 | Network troubleshooting | [Wireshark Troubleshooting Casebook](https://github.com/Medalitijani/wireshark-troubleshooting-casebook) | Six investigations covering DHCP, DNS, ARP, ICMP, TCP handshake, and a refused TCP connection | Wireshark, TCP/IP, Windows networking tools |
 | IT support & service operations | [IT Helpdesk](https://github.com/Medalitijani/helpdesk-app) · [Live demo](https://helpdesk-app-9y13.onrender.com/) | Educational ticketing prototype with authentication, role-based permissions, ticket lifecycle, assignment, comments, dashboard, CSV export, and optional email notifications | Node.js, Express 5, SQLite, JavaScript, Jest |
+| Systems monitoring | [SysGuard](https://github.com/Medalitijani/sysguard) · [Online demo](https://mohamed-ali-tijani.vercel.app/sysguard-demo.html) | Local-first Windows monitoring dashboard for CPU, memory, disk, uptime, network interfaces, ICMP connectivity, Windows services, alerting and metric history. Online demo uses simulated data only. | Python, FastAPI, psutil, SQLite, PowerShell, HTML, CSS, JavaScript |
 
 ## Technical capabilities practiced
 
@@ -34,6 +34,7 @@ The projects below are personal labs, prototypes, and demonstrations. Their envi
 - [Small Business Infrastructure — architecture, verification matrix and test boundaries](https://github.com/Medalitijani/small-business-it-infrastructure)
 - [Wireshark Casebook — six packet-level investigations](https://github.com/Medalitijani/wireshark-troubleshooting-casebook)
 - [IT Helpdesk — architecture, security controls, tests and known limitations](https://github.com/Medalitijani/helpdesk-app)
+- [SysGuard — local Windows monitoring dashboard, API, tests and security boundaries](https://github.com/Medalitijani/sysguard)
 
 ## Project scope and transparency
 
@@ -41,6 +42,7 @@ The projects below are personal labs, prototypes, and demonstrations. Their envi
 - Active Directory and Group Policy work is completed in a browser-based Windows Server simulator, not on a physical production server.
 - PowerShell inventory and disk-space scripts were tested on a Windows 11 PC; the Active Directory user-creation script is documented as a dry run and has not been run against a live domain.
 - The Helpdesk application is an educational prototype. Its README documents deployment constraints, session persistence, and other production limitations.
+- SysGuard runs locally on the Windows host being monitored. Its online portfolio preview is an interactive simulation with fictional values; it does not access visitors' devices or expose a live monitoring endpoint.
 
 ## Contact
 
