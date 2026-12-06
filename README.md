@@ -1,4 +1,6 @@
-# Mohamed Ali Tijani — System & Network Administration Portfolio
+# Mohamed Ali Tijani — Technicien Supérieur en Informatique de Gestion
+
+**Support Informatique · Systèmes · Réseaux**
 
 A technical portfolio documenting practical work in **network infrastructure, Windows administration concepts, IT support operations, troubleshooting, automation, and network engineering tools**.
 
