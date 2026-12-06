@@ -66,7 +66,7 @@
   <article class="panel"><div class="panelhead"><div><div class="eyebrow">WINDOWS SERVICE WATCH</div><h2>Service status · selected host</h2></div><span class="mutedmono">SAMPLE INVENTORY</span></div><div class="service-list" id="service-list"></div></article>
   <article class="panel" id="diagnostics"><div class="panelhead"><div><div class="eyebrow">TROUBLESHOOTING TOOLKIT</div><h2>Run a diagnostic</h2></div><span class="mutedmono">SIMULATED OUTPUT</span></div><div class="diag-actions"><button class="btn" data-diagnostic="dns">DNS lookup</button><button class="btn" data-diagnostic="gateway">Gateway test</button><button class="btn" data-diagnostic="disk">Disk check</button><button class="btn" data-diagnostic="inventory">System inventory</button></div><div class="diag-output" id="diag-output" aria-live="polite">Ready. Choose a diagnostic to view a sample result for the selected endpoint.</div></article>
 </section>
-<footer class="footer"><span>SYSGUARD · WINDOWS INFRASTRUCTURE MONITORING</span><span>Interactive demo · sample data only · <a href="https://github.com/Medalitijani/sysguard" target="_blank" rel="noopener">View source repository ↗</a> · <a href="https://github.com/Medalitijani/sysguard/releases" target="_blank" rel="noopener">Windows releases ↗</a></span></footer>
+<footer class="footer"><span>SYSGUARD · WINDOWS INFRASTRUCTURE MONITORING</span><span>Interactive demo · sample data only · <a href="https://github.com/Medalitijani/sysguard" target="_blank" rel="noopener">View source repository ↗</a> · <a href="https://github.com/Medalitijani/sysguard#run-locally-single-computer-mode" target="_blank" rel="noopener">Windows setup guide ↗</a></span></footer>
 </main>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -97,7 +97,7 @@ function renderKpis(){
 $("fleet-total").innerHTML=String(hosts.length).padStart(2,"0")+' <small>hosts</small>';
 $("fleet-online").textContent=activeHosts().length+" online · "+(hosts.length-activeHosts().length)+" offline";
 $("fleet-bar").style.width=(activeHosts().length/hosts.length*100)+"%";
-["cpu","ram"].forEach(k=>{const v=avg(k);$("avg-"+k).textContent=v;$(" "+k+"-label");$(k+"-meter").style.width=v+"%";$(k+"-label").textContent=v>=80?"High": "Normal";$(k+"-label").className=v>=80?"delta warn":"delta"});
+["cpu","ram"].forEach(k=>{const v=avg(k);$("avg-"+k).textContent=v;$(k+"-meter").style.width=v+"%";$(k+"-label").textContent=v>=80?"High": "Normal";$(k+"-label").className=v>=80?"delta warn":"delta"});
 const count=alerts.filter(a=>!a.ack).length;$("active-count").textContent=String(count).padStart(2,"0");$("alert-status").textContent=count+" OPEN";$("alert-label").textContent=count?"Needs review":"All clear";$("alert-label").className=count?"delta warn":"delta";$("alert-meter").style.width=Math.min(100,count*25)+"%";
 }
 function renderChart(){
