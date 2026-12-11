@@ -1514,6 +1514,17 @@ a:focus-visible,button:focus-visible,.project-details summary:focus-visible{outl
     a:focus-visible,button:focus-visible,.project-details summary:focus-visible{outline-color:#7fa2b8!important}
     @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 
+
+    /* Replace the animated legacy orange heading underline with steel-blue. */
+    .reveal.visible .section-title em{
+      background-image:linear-gradient(#315d78,#315d78)!important;
+    }
+    .section-title em{ text-decoration-color:#315d78!important; }
+    .practice-card::after,.project-gallery .project::after,
+    .nav-links a:not(.nav-cta)::after,.project-links a::after{
+      background:#315d78!important;
+    }
+
 </style>
 </head>
 <body>
