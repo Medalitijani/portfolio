@@ -1213,7 +1213,116 @@ a:focus-visible,button:focus-visible,.project-details summary:focus-visible{outl
       color: #fff !important;
     }
 
-</style>
+
+    
+    /* FINAL PALETTE — white, soft grey and neutral graphite only */
+    :root {
+      --navy: #343a40;
+      --navy-2: #4b535b;
+      --blue: #737d86;
+      --blue-2: #eef0f2;
+      --ink: #343a40;
+      --ink-soft: #4b535b;
+      --muted: #737b83;
+      --soft: #f4f5f6;
+      --paper: #ffffff;
+      --surface: #ffffff;
+      --surface-soft: #f1f2f3;
+      --line: #e3e5e7;
+      --accent: #737d86;
+      --green: #737d86;
+      --white: #ffffff;
+      --shadow: 0 14px 36px rgba(35, 42, 48, .06);
+    }
+    html, body { background: #fff; color: #343a40; }
+    ::selection { background: #dfe2e5; color: #343a40; }
+    .progress { background: #aeb5bb; }
+    .header, .header.scrolled { background: rgba(255,255,255,.97); border-color: #e5e7e9; box-shadow: 0 6px 22px rgba(35,42,48,.035); }
+    .brand, .hero h1, .section-title, .about-statement,
+    .project h3, .practice-card h3, .skill h3 { color: #343a40; }
+    .brand-mark, .github-icon { background: #eceeef; color: #454d55; box-shadow: none; }
+    .nav-links a { color: #69727a; }
+    .nav-links a:hover, .nav-links a.active,
+    .eyebrow, .section-kicker, .project-meta, .practice-num, .skill-index,
+    .project-links a, .detail-trigger-kicker, .project-detail-item strong { color: #69727a; }
+    .eyebrow:before, .section-kicker:before, .nav-links a:not(.nav-cta):after,
+    .project-links a:after, .project-gallery .project:after, .practice-card:after { background: #aeb5bb; }
+    .nav-links .nav-cta, .btn-primary, .hero .actions .btn-primary,
+    .contact-actions .btn-primary {
+      background: #e9ebed; border-color: #dfe2e5; color: #343a40; box-shadow: none;
+    }
+    .nav-links .nav-cta:hover, .btn-primary:hover, .hero .actions .btn-primary:hover,
+    .contact-actions .btn-primary:hover { background: #dfe2e5; border-color: #d5d9dc; color: #343a40; }
+    .language, .menu-toggle { background: #fff; border-color: #e1e4e6; color: #4b535b; }
+    .language button[aria-pressed=true], .filter[aria-pressed=true] {
+      background: #e9ebed; border-color: #dfe2e5; color: #343a40;
+    }
+    .hero { background: linear-gradient(135deg, #f5f6f7 0%, #fff 76%, #f1f2f3 100%); border-color: #e7e9eb; }
+    .hero:before { border-color: #e1e4e6; box-shadow: 0 0 0 55px rgba(52,58,64,.025), 0 0 0 110px rgba(52,58,64,.014); }
+    .hero h1 span, .hero-typed, .section-title em, .about-statement span { color: #737b83 !important; }
+    .hero-role { background: #eceeef; border-left-color: #aeb5bb; color: #4b535b; }
+    .hero-copy, .about-copy p, .project p, .practice-card p, .skill li, .section-desc { color: #737b83; }
+    .btn { background: #fff; border-color: #dfe2e5; color: #454d55; }
+    .btn:hover { border-color: #bfc5ca; color: #343a40; box-shadow: 0 7px 18px rgba(35,42,48,.06); }
+    .portrait-frame { background: #f0f1f2; border-color: #e1e4e6; box-shadow: 12px 12px 0 #eceeef; }
+    .portrait-frame img { filter: grayscale(100%) !important; }
+    .portrait-note { background: #eceeef; color: #343a40; box-shadow: 4px 4px 0 #dfe2e5; }
+    .portrait-note span { color: #737b83; }
+    .trustbar { background: #f1f2f3; border-color: #e3e5e7; }
+    .trust-item { border-color: #dfe2e5; }
+    .trust-item strong { color: #343a40; }
+    .trust-item span { color: #737b83; }
+    .section-soft { background: #f5f6f7; border-color: #e5e7e9; }
+    .edu, .practice-card, .project { background: #fff; border-color: #e2e5e7; }
+    .edu small { color: #737b83; }
+    .edu span { color: #737b83; }
+    .filter { background: #fff; border-color: #e1e4e6; color: #69727a; }
+    .filter:hover { border-color: #bfc5ca; color: #343a40; }
+    .project { box-shadow: 0 5px 20px rgba(35,42,48,.035); }
+    .project:hover, .practice-card:hover { border-color: #c8cdd1; box-shadow: 0 14px 32px rgba(35,42,48,.07); }
+    .project-visual { background: #f0f1f2; border-color: #e2e5e7; }
+    .project-symbol--helpdesk, .project-symbol--network, .project-symbol--wireshark,
+    .project-symbol--northstar, .project-visual .cover { color: #737b83; }
+    .symbol-caption { color: #737b83; }
+    .tags span, .project-stack span { background: #f2f3f4; border-color: #e6e8ea; color: #68717a; }
+    .project-links, .project-stack, .skills-grid, .skill + .skill { border-color: #e5e7e9; }
+    .project-details { background: #f3f4f5; border-color: #e1e4e6; }
+    .project-details summary, .detail-trigger-title { color: #454d55; }
+    .project-details-plus { background: #fff; border-color: #dfe2e5; color: #69727a; }
+    .project-details:hover .project-details-plus { background: #e9ebed; border-color: #d5d9dc; color: #343a40; }
+    .project-detail-grid { background: #fff; border-color: #e1e4e6; }
+    .project-detail-item p { color: #737b83; }
+    .practice-index, .edu-symbol, .skill-symbol { background: #f0f1f2; border-color: #e1e4e6; color: #737b83; }
+    .practice-arrow { color: #a1a8ae; }
+    .skill li { border-color: #eceeef; }
+    .github-panel { background: #f3f4f5; border-color: #e1e4e6; }
+    .github-copy strong, .github-stat strong { color: #343a40; }
+    .github-copy span, .github-stat span { color: #737b83; }
+    .contact { background: #f5f6f7; color: #343a40; border-top: 1px solid #e5e7e9; }
+    .contact .section-kicker { color: #737b83; }
+    .contact .section-title, .contact .section-title em { color: #343a40; }
+    .contact .section-desc { color: #737b83; }
+    .contact-actions .btn, .contact-actions .btn-primary {
+      background: #fff; border-color: #dfe2e5; color: #454d55;
+    }
+    .contact-actions .btn:hover, .contact-actions .btn-primary:hover {
+      background: #eceeef; border-color: #d5d9dc; color: #343a40;
+    }
+    .action-feedback { color: #69727a; }
+    footer { background: #eceeef; color: #69727a; border-top: 1px solid #e1e4e6; }
+    .footer-links a:hover { color: #343a40; }
+    .footer-links .ui-icon, .ui-icon, .nav-links .ui-icon { color: #737b83; }
+    .back-to-top { background: #e9ebed; border-color: #dfe2e5; color: #454d55; box-shadow: 0 8px 20px rgba(35,42,48,.08); }
+    .back-to-top:hover { background: #dfe2e5; color: #343a40; }
+    .availability i { background: #929ba3; box-shadow: 0 0 0 4px rgba(146,155,163,.14); }
+    .typed-caret, .hero-typed::before { background: #929ba3 !important; box-shadow: 0 0 0 5px rgba(146,155,163,.12) !important; }
+    a:focus-visible, button:focus-visible, .project-details summary:focus-visible { outline: 3px solid #aeb5bb; outline-offset: 3px; }
+    @media(max-width:760px) {
+      .nav-links { background: #fff; border-color: #e5e7e9; }
+      .portrait-frame { box-shadow: 10px 10px 0 #eceeef; }
+    }
+
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-fr="Aller au contenu principal" data-en="Skip to main content">Aller au contenu principal</a>
