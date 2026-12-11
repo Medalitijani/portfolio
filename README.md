@@ -1,15 +1,15 @@
-# Mohamed Ali Tijani — Technicien Supérieur en Informatique de Gestion
+# Mohamed Ali Tijani — Administrateur systèmes et réseaux
 
 **Support Informatique · Systèmes · Réseaux**
 
 A technical portfolio documenting practical work in **network infrastructure, Windows administration concepts, IT support operations, troubleshooting, automation, and network engineering tools**.
 
 🌐 **Live portfolio:** https://mohamed-ali-tijani.vercel.app  
-📄 **CV — Systems & Networks:** [View my CV](cv.html)
+📄 **CV:** [Consulter mon CV](cv.html) — French and English versions follow the portfolio language selection.
 
 ## Professional direction
 
-Higher Technician graduate in Management Computing (BTS, IPSET, Tunisia), targeting roles in **System & Network Administration, IT Support, and Network Technician**.
+Graduate of IPSET in Informatique de Gestion (BTS and BTP), targeting roles in **Systems and Network Administration, IT Support, and Network Technician**.
 
 The projects below are personal labs, prototypes, and demonstrations. Their environments and testing boundaries are stated explicitly; they are not represented as client deployments or production operations.
 
@@ -52,4 +52,4 @@ The projects below are personal labs, prototypes, and demonstrations. Their envi
 
 ---
 
-*Repository for the personal portfolio website. Project implementation details and supporting evidence are maintained in the linked project repositories.*
+*Repository for the personal portfolio website. The CV is served from `cv.html`; its language follows the portfolio language preference, with French as the fallback. Project implementation details and supporting evidence are maintained in the linked project repositories.*
