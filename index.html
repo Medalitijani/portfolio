@@ -1101,6 +1101,14 @@ a:focus-visible,button:focus-visible,.project-details summary:focus-visible{outl
 
     /* Minimal visual system: graphite, off-white and one muted slate accent */
     :root {
+      --navy: #20252b;
+      --navy-2: #343b43;
+      --blue: #65788b;
+      --blue-2: #e9ecef;
+      --green: #65788b;
+      --white: #ffffff;
+      --soft: #f0f1ef;
+      --line: #dedfdd;
       --ink: #20252b;
       --ink-soft: #343b43;
       --muted: #68717b;
@@ -1157,6 +1165,24 @@ a:focus-visible,button:focus-visible,.project-details summary:focus-visible{outl
       .hero .portrait-frame { animation: none; }
       .project-visual img, .project, .practice-card, .edu, .skill { transition: none; }
     }
+    .nav-links a { color: var(--muted); }
+    .hero-role { background: #e9ebed; color: var(--ink-soft); }
+    .edu-symbol, .practice-index, .skill-symbol {
+      background: #eceeec;
+      color: var(--accent);
+      border-color: var(--line);
+    }
+    .skill-symbol--2, .skill-symbol--3, .skill-symbol--4 { color: var(--accent); }
+    .skill:hover .skill-symbol { background: #e2e5e5; }
+    .project-visual .cover { color: var(--accent); }
+    .cover-mark { border-color: var(--line); background: #fff; box-shadow: 0 10px 22px rgba(24,29,34,.05); }
+    .cover-copy { color: var(--ink); }
+    .project-links a::after, .nav-links a:not(.nav-cta)::after { background: var(--accent); }
+    .footer-links .ui-icon { color: #c2c9ce; }
+    .github-copy strong, .github-stat strong { color: var(--ink); }
+    .github-copy span, .github-stat span { color: var(--muted); }
+    .project:hover .project-visual img { filter: none !important; }
+
 </style>
 </head>
 <body>
