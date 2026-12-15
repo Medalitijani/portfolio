@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101113">
+  <meta name="theme-color" content="#080808">
   <meta name="description" content="Portfolio de Mohamed Ali Tijani, orienté administration systèmes et réseaux : infrastructure, dépannage, environnements Windows et projets techniques.">
   <title>Mohamed Ali Tijani — Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1599,135 +1599,86 @@ a:focus-visible,button:focus-visible,.project-details summary:focus-visible{outl
     }
 
   
-    /* PREMIUM DARK & GOLD — restrained, editorial, high-contrast */
+    /* STRICT BLACK & GOLD — the only visual palette */
     :root{
-      --navy:#101113;--navy-2:#1a1b1d;--blue:#c3a36b;--blue-2:#29251e;
-      --ink:#eeeae1;--muted:#aaa49a;--soft:#171819;--line:#343331;
-      --white:#f1eee7;--green:#91a18b;--shadow:0 22px 55px rgba(0,0,0,.34);
+      --navy:#080808;--navy-2:#17130c;--blue:#d4af37;--blue-2:#2b2310;
+      --ink:#d4af37;--muted:#b99a42;--soft:#0d0c09;--line:#66521b;
+      --white:#d4af37;--green:#d4af37;--shadow:0 20px 55px rgba(0,0,0,.65);
       --max:1160px;
     }
-    html,body{background:#101113;color:#eeeae1}
-    ::selection{background:#c3a36b;color:#101113}
-    .progress{height:2px;background:#c3a36b}
-    .header{background:rgba(16,17,19,.96);border-bottom:1px solid #302f2c;backdrop-filter:blur(18px)}
-    .header.scrolled{background:rgba(16,17,19,.985);box-shadow:0 10px 30px rgba(0,0,0,.28)}
-    .brand{color:#f1eee7;letter-spacing:-.025em}
-    .brand-mark{background:#c3a36b;color:#111214;border:1px solid #d5bd91;border-radius:3px;box-shadow:none}
-    .nav-links{gap:22px}
-    .nav-links a{color:#b8b2a7}
-    .nav-links a:hover,.nav-links a.active{color:#dfc99f}
-    .nav-links a:not(.nav-cta):after{background:#c3a36b}
-    .nav-links .nav-cta{background:#c3a36b;color:#111214;border:1px solid #c3a36b;border-radius:3px}
-    .nav-links .nav-cta:hover{background:#d8bd8a;color:#111214}
-    .language{background:#191a1c;border:1px solid #393835;border-radius:3px}
-    .language button{color:#b8b2a7}
-    .language button[aria-pressed=true]{background:#302a20;color:#e5d1aa;border-radius:2px}
-    .menu-toggle{background:#191a1c;border:1px solid #393835;color:#eeeae1;border-radius:3px}
-    .hero{isolation:isolate;overflow:hidden;background:linear-gradient(115deg,#101113 0%,#151617 64%,#1c1b18 100%);border-bottom:1px solid #302f2c}
-    .hero:before{width:570px;height:570px;right:-220px;top:-255px;border:1px solid rgba(195,163,107,.25);border-radius:50%;box-shadow:0 0 0 58px rgba(195,163,107,.035),0 0 0 116px rgba(195,163,107,.018)}
-    .hero:after{opacity:.075;background-image:linear-gradient(rgba(195,163,107,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(195,163,107,.22) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(90deg,transparent,#000 100%)}
-    .hero-grid{gap:54px;padding:82px 0 84px}
-    .eyebrow,.section-kicker{color:#d2b77f;letter-spacing:.17em}
-    .eyebrow:before,.section-kicker:before{background:#c3a36b}
-    .hero h1{color:#f2efe8;letter-spacing:-.078em}
-    .hero h1 span{color:#c3a36b}
-    .hero-role{background:transparent;color:#d0c8b9;padding:0;font-size:.88rem;letter-spacing:.015em}
-    .hero-typed{color:#d8bf91}
-    .hero-typed:before,.typed-caret{background:#c3a36b;box-shadow:0 0 0 4px rgba(195,163,107,.10)}
-    .hero-copy{color:#b6b1a8}
-    .actions{gap:11px}
-    .btn{background:#1b1c1e;border:1px solid #45423b;color:#eeeae1;border-radius:3px}
-    .btn:hover{background:#242526;border-color:#a88c5c;box-shadow:0 9px 22px rgba(0,0,0,.24)}
-    .btn-primary{background:#c3a36b;border-color:#c3a36b;color:#111214;box-shadow:none}
-    .btn-primary:hover{background:#d8bd8a;border-color:#d8bd8a;color:#111214;box-shadow:0 10px 24px rgba(195,163,107,.12)}
-    .availability{color:#b9b3a8}
-    .availability i{background:#91a18b;box-shadow:0 0 0 4px rgba(145,161,139,.12)}
-    .portrait-wrap{min-height:450px}
-    .portrait-frame{width:min(350px,85%);height:420px;padding:8px;background:#1c1d1e;border:1px solid #514a3c;border-radius:3px;box-shadow:14px 14px 0 #29251e,0 25px 55px rgba(0,0,0,.34);transform:rotate(.6deg)}
-    .portrait-frame img{border-radius:1px;filter:saturate(.82) contrast(1.02);object-position:50% 18%}
-    .portrait-note{background:#1b1c1e;border:1px solid #625239;border-radius:3px;color:#f0ece3;box-shadow:0 12px 28px rgba(0,0,0,.32)}
-    .portrait-note span{color:#b8b0a2}
+    html,body{background:#080808!important;color:#d4af37}
+    ::selection{background:#d4af37;color:#080808}
+    .progress{background:#d4af37}
+    .header,.header.scrolled{background:rgba(8,8,8,.98);border-color:#66521b;box-shadow:0 10px 30px rgba(0,0,0,.55)}
+    .brand,.hero h1,.section-title,.about-statement,.project h3,.practice-card h3,.skill h3,
+    .github-copy strong,.github-stat strong,.contact .section-title{color:#d4af37}
+    .brand-mark,.github-icon{background:#d4af37;color:#080808;border:1px solid #d4af37;border-radius:2px;box-shadow:none}
+    .nav-links a,.language button,.hero-copy,.section-desc,.about-copy p,.project p,
+    .practice-card p,.skill li,.github-copy span,.github-stat span,.contact .section-desc,
+    .availability,.portrait-note span,.edu span,.symbol-caption{color:#b99a42}
+    .nav-links a:hover,.nav-links a.active,.footer-links a:hover{color:#f0d77a}
+    .nav-links a:not(.nav-cta):after,.eyebrow:before,.section-kicker:before{background:#d4af37}
+    .nav-links .nav-cta,.btn-primary,.contact-actions .btn-primary{background:#d4af37;border-color:#d4af37;color:#080808;border-radius:2px}
+    .nav-links .nav-cta:hover,.btn-primary:hover,.contact-actions .btn-primary:hover{background:#f0d77a;border-color:#f0d77a;color:#080808}
+    .language,.menu-toggle{background:#10100d;border:1px solid #66521b;border-radius:2px;color:#d4af37}
+    .language button[aria-pressed=true],.filter[aria-pressed=true]{background:#d4af37;color:#080808;border-color:#d4af37}
+    .hero{isolation:isolate;background:#080808;border-color:#66521b}
+    .hero:before{border:1px solid rgba(212,175,55,.42);box-shadow:0 0 0 58px rgba(212,175,55,.07),0 0 0 116px rgba(212,175,55,.035)}
+    .hero:after{opacity:.12;background-image:linear-gradient(rgba(212,175,55,.2) 1px,transparent 1px),linear-gradient(90deg,rgba(212,175,55,.2) 1px,transparent 1px)}
+    .eyebrow,.section-kicker,.hero h1 span,.hero-typed,.section-title em,.about-statement span,
+    .project-meta,.project-links a,.project-detail-item strong,.detail-trigger-kicker,
+    .practice-num,.skill-index,.action-feedback{color:#d4af37}
+    .hero-role{background:transparent;color:#d4af37}
+    .hero-typed:before,.typed-caret,.availability i{background:#d4af37;box-shadow:none}
+    .btn,.contact-actions .btn{background:#11100c;border:1px solid #80651e;color:#d4af37;border-radius:2px}
+    .btn:hover,.contact-actions .btn:hover{background:#211b0d;border-color:#f0d77a;color:#f0d77a;box-shadow:0 9px 22px rgba(0,0,0,.4)}
+    .portrait-frame{background:#11100c;border:1px solid #80651e;border-radius:2px;box-shadow:12px 12px 0 #3b2e0e,0 25px 55px rgba(0,0,0,.6)}
+    .portrait-frame img{filter:grayscale(1) sepia(.75) contrast(1.08);border-radius:1px}
+    .portrait-note{background:#11100c;border:1px solid #80651e;color:#d4af37;border-radius:2px;box-shadow:0 12px 28px rgba(0,0,0,.6)}
     .trustbar{display:none}
-    section.section{padding:82px 0}
-    .section-soft{background:#171819;border-top:1px solid #2d2d2a;border-bottom:1px solid #2d2d2a}
-    .section-title{color:#f0ede6;letter-spacing:-.068em}
-    .section-title em,.about-statement span{color:#c3a36b}
-    .section-desc{color:#aaa69e}
-    .about-grid{gap:78px}
-    .about-statement{color:#eeeae1}
-    .about-copy p{color:#b6b1a8}
-    .edu{background:#1c1d1e;border:1px solid #393834;border-radius:3px}
-    .edu small{color:#d2b77f}
-    .edu strong{color:#eeeae1}
-    .edu span{color:#aaa69a}
+    section.section{background:#080808;padding:82px 0}
+    .section-soft{background:#0d0c09;border-color:#66521b}
+    .edu,.project,.project-content,.practice-card,.github-panel{background:#11100c;border:1px solid #66521b;border-radius:2px;box-shadow:none}
+    .edu small,.project-meta,.project-links a,.practice-num,.skill-index{color:#d4af37}
+    .edu strong,.project h3,.practice-card h3,.skill h3{color:#d4af37}
+    .edu span,.project p,.practice-card p,.skill li{color:#b99a42}
     .filters{gap:8px}
-    .filter{background:#1b1c1e;border:1px solid #3b3934;color:#bcb6ab;border-radius:3px}
-    .filter:hover{border-color:#9b8054;color:#e0c99e}
-    .filter[aria-pressed=true]{background:#332b1f;border-color:#a88c5c;color:#e6d3ad}
+    .filter{background:#11100c;border:1px solid #66521b;color:#b99a42;border-radius:2px}
+    .filter:hover{border-color:#d4af37;color:#f0d77a}
     .project-grid{gap:17px}
-    .project{background:#1b1c1e;border:1px solid #373733;border-radius:3px;box-shadow:0 7px 22px rgba(0,0,0,.16)}
-    .project:hover{transform:translateY(-3px);border-color:#8e754c;box-shadow:0 17px 35px rgba(0,0,0,.28)}
-    .project-visual{height:218px;background:#202123;border-bottom:1px solid #383733}
-    .project-visual img{border-radius:1px}
-    .project-symbol,.project-symbol--helpdesk,.project-symbol--network,.project-symbol--wireshark,.project-symbol--northstar{color:#d0b77f}
-    .project-symbol:before,.project-symbol:after{opacity:.09}
-    .symbol-caption{color:#aaa69c}
-    .project-content{background:#1b1c1e;padding:22px}
-    .project-meta,.project-links a,.project-detail-item strong,.detail-trigger-kicker{color:#d2b77f}
-    .project h3{color:#f0ede6}
-    .project p{color:#b0ada6}
-    .tags span,.project-stack span{background:#252627;border:1px solid #3b3a35;color:#c8c1b4;border-radius:2px}
-    .project-links{border-color:#393834}
-    .project-links a{color:#d6bd8d}
-    .project-links a:hover{color:#f0dfbd}
-    .project-links a:after,.project-gallery .project:after,.practice-card:after{background:#c3a36b}
-    .project:before{background:radial-gradient(340px circle at var(--pointer-x,50%) var(--pointer-y,50%),rgba(195,163,107,.07),transparent 70%)}
-    .project-details{background:#242526;border-color:#4b4437;box-shadow:none}
-    .project-details:hover{border-color:#92784e;box-shadow:0 8px 20px rgba(0,0,0,.16)}
-    .project-details summary{color:#dfc99f}
-    .project-details-plus{background:#332b20;border-color:#625239;color:#dfc99f}
-    .project-details:hover .project-details-plus{background:#c3a36b;border-color:#c3a36b;color:#111214}
-    .project-detail-grid{background:#1b1c1e;border-color:#4b4437}
-    .project-detail-item p{color:#b6b1a8}
-    .practice-card{background:#1c1d1e;border:1px solid #393834;border-radius:3px}
-    .practice-card:hover{background:#222324;border-color:#8e754c}
-    .practice-num,.skill-index{color:#d2b77f}
-    .practice-card h3,.skill h3{color:#eeeae1}
-    .practice-card p,.skill li{color:#aaa69e}
-    .practice-index{background:#302a20;color:#d2b77f;border-color:#514735}
-    .practice-compact .practice-card:hover .practice-index{background:#c3a36b;border-color:#c3a36b;color:#111214}
-    .practice-arrow{color:#9b927f}
-    .skills-grid,.skill+.skill{border-color:#3a3935}
-    .skill-symbol{background:#292720;border:1px solid #514735;color:#d2b77f}
-    .skill-symbol--2,.skill-symbol--3,.skill-symbol--4{color:#d2b77f}
-    .skill:hover .skill-symbol{background:#393124}
-    .skill li{border-color:#30302d}
-    .skill li:hover{color:#dfc99f}
-    .github-panel{background:#1c1d1e;border:1px solid #3a3935;border-radius:3px}
-    .github-icon{background:#302a20;color:#d2b77f;border-radius:3px}
-    .github-copy strong,.github-stat strong{color:#eeeae1}
-    .github-copy span,.github-stat span{color:#aaa69e}
+    .project:hover,.practice-card:hover{border-color:#d4af37;box-shadow:0 15px 34px rgba(0,0,0,.55);transform:translateY(-3px)}
+    .project-visual{background:#0b0a08;border-color:#66521b}
+    .project-visual img{filter:grayscale(1) sepia(.65) contrast(1.05)}
+    .project-symbol,.project-symbol--helpdesk,.project-symbol--network,.project-symbol--wireshark,.project-symbol--northstar{color:#d4af37}
+    .project-symbol:before,.project-symbol:after{opacity:.12}
+    .tags span,.project-stack span{background:#1b170c;border:1px solid #66521b;color:#d4af37;border-radius:2px}
+    .project-links,.skill li,.skills-grid,.skill+.skill,.project-detail-grid{border-color:#66521b}
+    .project-links a:hover{color:#f0d77a}
+    .project:before{background:radial-gradient(340px circle at var(--pointer-x,50%) var(--pointer-y,50%),rgba(212,175,55,.1),transparent 70%)}
+    .project-details{background:#17130c;border-color:#80651e}
+    .project-details summary,.project-details-plus{color:#d4af37}
+    .project-details-plus{background:#2b2310;border-color:#80651e}
+    .project-details:hover .project-details-plus{background:#d4af37;color:#080808}
+    .project-detail-grid{background:#11100c}
+    .project-detail-item p{color:#b99a42}
+    .practice-index,.skill-symbol{background:#211a0a;border:1px solid #80651e;color:#d4af37}
+    .practice-arrow{color:#b99a42}
+    .skill li:hover{color:#f0d77a}
+    .github-icon{background:#d4af37;color:#080808}
     .github-stats{display:none}
-    .contact{background:#141516;border-top:1px solid #5b4a30}
-    .contact .section-kicker{color:#d2b77f}
-    .contact .section-title{color:#f2efe8}
-    .contact .section-title em{color:#d2b77f}
-    .contact .section-desc{color:#b8b2a7}
-    .contact-actions .btn{background:#202123;border-color:#4a463d;color:#eeeae1}
-    .contact-actions .btn-primary{background:#c3a36b;border-color:#c3a36b;color:#111214}
-    .contact-actions .btn:hover{background:#292a2b;border-color:#a88c5c;color:#fff}
-    .contact-actions .btn-primary:hover{background:#d8bd8a;border-color:#d8bd8a;color:#111214}
-    .action-feedback{color:#d2b77f}
-    footer{background:#0b0c0d;color:#a7a197;border-top:1px solid #292927}
-    .footer-links a:hover{color:#dfc99f}
-    .back-to-top{background:#1c1d1e;border:1px solid #6b5839;color:#dfc99f;border-radius:3px}
-    .back-to-top:hover{background:#c3a36b;color:#111214}
-    a:focus-visible,button:focus-visible,.project-details summary:focus-visible{outline:2px solid #d7bd8d;outline-offset:3px}
+    .contact{background:#080808;border-top:1px solid #80651e}
+    .contact .section-kicker,.contact .section-title,.contact .section-title em{color:#d4af37}
+    .contact .section-desc{color:#b99a42}
+    footer{background:#050505;color:#b99a42;border-top:1px solid #66521b}
+    .footer-links a:hover{color:#f0d77a}
+    .back-to-top{background:#11100c;border:1px solid #80651e;color:#d4af37;border-radius:2px}
+    .back-to-top:hover{background:#d4af37;color:#080808}
+    a:focus-visible,button:focus-visible,.project-details summary:focus-visible{outline:2px solid #f0d77a;outline-offset:3px}
     @media(max-width:760px){
-      .nav-links{background:#171819;border-color:#343331;box-shadow:0 18px 25px rgba(0,0,0,.32)}
-      .nav-links a{border-color:#30302d}
+      .nav-links{background:#080808;border-color:#66521b;box-shadow:0 18px 25px rgba(0,0,0,.6)}
+      .nav-links a{border-color:#3b2e0e}
       .hero-grid{padding:55px 0 50px}
-      .portrait-frame{box-shadow:10px 10px 0 #29251e}
+      .portrait-frame{box-shadow:9px 9px 0 #3b2e0e}
       section.section{padding:66px 0}
     }
     @media(prefers-reduced-motion:reduce){.hero:before{animation:none!important}}
