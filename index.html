@@ -1525,7 +1525,80 @@ a:focus-visible,button:focus-visible,.project-details summary:focus-visible{outl
       background:#315d78!important;
     }
 
-</style>
+
+    /* FINAL COLOR SYSTEM — Navy blue & white */
+    :root{
+      --navy:#102744;--navy-2:#1b3d63;--blue:#245da8;--blue-2:#eaf1f9;
+      --ink:#17283d;--muted:#63748a;--soft:#f4f7fb;--line:#dce5ef;--white:#ffffff;
+      --green:#16845d;--shadow:0 18px 48px rgba(16,39,68,.09);--max:1160px;
+    }
+    body{background:#fff;color:#17283d}
+    .progress{background:#245da8;height:3px}
+    .header{background:rgba(255,255,255,.96);border-bottom:1px solid #dce5ef}
+    .brand{color:#102744}.brand-mark{background:#102744;color:#fff;border-radius:10px;box-shadow:0 6px 16px rgba(16,39,68,.16)}
+    .nav-links a{color:#526780}.nav-links a:hover,.nav-links a.active{color:#245da8}
+    .nav-links .nav-cta{background:#102744;color:#fff;border-radius:7px}
+    .nav-links .nav-cta:hover{background:#245da8;color:#fff}
+    .language{border:1px solid #dce5ef;background:#fff;border-radius:8px}
+    .language button[aria-pressed=true]{background:#eaf1f9;color:#245da8;border-radius:5px}
+    .menu-toggle{border-radius:8px;border-color:#dce5ef;background:#fff;color:#102744}
+    .hero{background:linear-gradient(125deg,#f4f7fb 0%,#fff 62%,#edf3fa 100%);border-bottom:1px solid #dce5ef}
+    .hero:before{border-color:#d8e3f0;box-shadow:0 0 0 55px rgba(234,241,249,.72),0 0 0 110px rgba(234,241,249,.48)}
+    .eyebrow,.section-kicker{color:#245da8}.eyebrow:before{background:#245da8}
+    .hero h1{color:#102744}.hero h1 span,.section-title em,.about-statement span{color:#245da8}
+    .hero-role{background:#eaf1f9;color:#1b3d63;border-radius:6px}
+    .hero-copy,.about-copy p{color:#5f7187}
+    .btn{border:1px solid #d3deeb;border-radius:7px;background:#fff;color:#102744}
+    .btn:hover{border-color:#8eadd2;box-shadow:0 8px 22px rgba(16,39,68,.10)}
+    .btn-primary{background:#245da8;border-color:#245da8;color:#fff;box-shadow:0 8px 20px rgba(36,93,168,.18)}
+    .btn-primary:hover{background:#1b4c8b;border-color:#1b4c8b;color:#fff}
+    .availability i{background:#16845d;box-shadow:0 0 0 4px rgba(22,132,93,.12)}
+    .portrait-frame{padding:9px;border:1px solid #d8e3f0;border-radius:14px;background:#fff;box-shadow:0 24px 58px rgba(16,39,68,.16);transform:rotate(1deg)}
+    .portrait-frame img{border-radius:9px;filter:none}
+    .portrait-note{background:#102744;color:#fff;border:1px solid #24476e;border-radius:8px;box-shadow:0 12px 28px rgba(16,39,68,.18)}
+    .portrait-note span{color:#c8d6e7}
+    .trustbar{background:#102744;border:0;color:#fff}
+    .trust-item{border-color:#294866}.trust-item strong{color:#fff}.trust-item span{color:#c4d2e2}
+    .section-soft{background:#f4f7fb;border-color:#dce5ef}
+    .section-title{color:#102744}
+    .section-desc{color:#63748a}
+    .about-statement{color:#102744}
+    .edu{background:#fff;border-color:#dce5ef;border-radius:8px}
+    .edu small{color:#245da8}.edu strong{color:#102744}
+    .filter{border:1px solid #dce5ef;border-radius:7px;background:#fff;color:#526780}
+    .filter:hover{border-color:#8eadd2;color:#245da8}
+    .filter[aria-pressed=true]{background:#102744;border-color:#102744;color:#fff}
+    .project{border:1px solid #dce5ef;border-radius:10px;background:#fff;box-shadow:0 6px 22px rgba(16,39,68,.045)}
+    .project:hover{transform:translateY(-4px);border-color:#b9cbe0;box-shadow:0 18px 42px rgba(16,39,68,.10)}
+    .project-visual{background:linear-gradient(145deg,#edf3fa,#f8fafd);border-bottom:1px solid #dce5ef}
+    .project-visual .cover{color:#245da8}.cover-mark{border-color:#d5e1ef;background:#fff;color:#245da8;box-shadow:0 10px 24px rgba(16,39,68,.08)}
+    .cover-copy{color:#102744}.cover-copy small{color:#63748a}
+    .project-meta{color:#245da8}.project h3{color:#102744}.project p{color:#63748a}
+    .tags span{background:#f1f5fa;border:1px solid #e2eaf3;color:#526780;border-radius:5px}
+    .project-links{border-color:#e4ebf3}.project-links a{color:#245da8}
+    .practice-card{border:1px solid #dce5ef;border-radius:9px;background:#fff}
+    .practice-card:hover{border-color:#a9c0dc;transform:translateY(-3px)}
+    .practice-num,.skill-index{color:#245da8}.practice-card h3,.skill h3{color:#102744}
+    .practice-card p,.skill li{color:#63748a}
+    .skills-grid{border-color:#dce5ef}.skill+.skill{border-color:#dce5ef}.skill li{border-color:#e8eef5}
+    .github-panel{border:1px solid #dce5ef;border-radius:10px;background:linear-gradient(110deg,#f1f5fa,#fff)}
+    .github-icon{border-radius:10px;background:#102744;color:#fff}
+    .github-copy strong,.github-stat strong{color:#102744}.github-copy span,.github-stat span{color:#63748a}
+    .contact{background:#102744;color:#fff}
+    .contact .section-kicker{color:#b8d0ed}.contact .section-title{color:#fff}.contact .section-title em{color:#b8d0ed}
+    .contact .section-desc{color:#d0dceb}
+    .contact-actions .btn{border-color:#486482;background:#193858;color:#fff}
+    .contact-actions .btn-primary{border-color:#3e78bd;background:#245da8;color:#fff}
+    .contact-actions .btn:hover{border-color:#91b4dc;background:#24496f}
+    footer{background:#0a1b2e;color:#bdcada}
+    .footer-links a:hover{color:#fff}
+    a:focus-visible,button:focus-visible{outline-color:#6fa2dc}
+    @media(max-width:700px){
+      .nav-links{border-color:#dce5ef;background:#fff;box-shadow:0 18px 25px rgba(16,39,68,.10)}
+      .nav-links a{border-color:#e8eef5}
+    }
+
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-fr="Aller au contenu principal" data-en="Skip to main content">Aller au contenu principal</a>
