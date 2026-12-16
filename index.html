@@ -460,6 +460,85 @@ footer { background:#0a0f13; }
   .portrait-frame { transform:none !important; }
 }
 
+
+/* Keep the typography composed; let the technical visual carry the impact. */
+.hero-grid { padding-block: 72px; gap: 54px; }
+.hero h1 { font-size:clamp(3.15rem,6.2vw,5.35rem); line-height:.98; letter-spacing:-.075em; }
+.hero-role { font-size:.9rem; }
+.ops-visual { position:relative; width:100%; max-width:510px; justify-self:end; overflow:hidden; border:1px solid rgba(140,169,194,.35); border-radius:8px; background:radial-gradient(ellipse at 50% 44%,rgba(76,111,139,.18),transparent 56%),linear-gradient(145deg,#17232d,#10171e 72%); box-shadow:0 28px 70px rgba(0,0,0,.3); isolation:isolate; }
+.ops-visual::before { content:""; position:absolute; inset:0; z-index:-1; opacity:.2; background-image:linear-gradient(rgba(140,169,194,.15) 1px,transparent 1px),linear-gradient(90deg,rgba(140,169,194,.15) 1px,transparent 1px); background-size:28px 28px; mask-image:linear-gradient(to bottom,black,transparent 95%); }
+.ops-topline,.ops-bottomline { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:15px 17px; color:#91a8ba; font-size:.58rem; font-weight:750; letter-spacing:.13em; }
+.ops-topline { border-bottom:1px solid rgba(140,169,194,.16); }
+.ops-topline>span:first-child { display:flex; align-items:center; gap:9px; }
+.ops-live-dot,.ops-node b,.ops-bottomline b { display:inline-block; width:6px; height:6px; border-radius:50%; background:#9bb9a8; box-shadow:0 0 12px rgba(155,185,168,.8); }
+.ops-live { color:#71889a; }
+.ops-canvas { position:relative; height:330px; margin:0 8px; }
+.ops-lines { position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
+.ops-link { fill:none; stroke:rgba(140,169,194,.25); stroke-width:1.3; }
+.ops-flow { fill:none; stroke:url(#ops-line); stroke-width:1.6; stroke-dasharray:5 9; animation:ops-dash 9s linear infinite; }
+.ops-packet { fill:#d0e1ed; filter:drop-shadow(0 0 5px #8ca9c2); }
+.packet-two { fill:#a9c4d8; }
+.packet-three { fill:#91a99b; }
+@keyframes ops-dash { to { stroke-dashoffset:-140; } }
+.ops-node { position:absolute; z-index:2; display:flex; width:112px; min-height:88px; flex-direction:column; align-items:center; justify-content:center; gap:3px; border:1px solid rgba(140,169,194,.35); border-radius:6px; background:rgba(19,29,38,.94); box-shadow:0 10px 24px rgba(0,0,0,.2); transition:transform .25s,border-color .25s,background .25s; }
+.ops-node:hover,.ops-node.is-active { transform:translateY(-4px) scale(1.035); border-color:#b5c9d9; background:#1d2c38; }
+.ops-node-icon { color:#b5c9d9; font-size:1.12rem; line-height:1.3; }
+.ops-node strong { color:#e4edf3; font-size:.61rem; letter-spacing:.1em; }
+.ops-node small { color:#8497a6; font-size:.57rem; }
+.ops-node b { width:auto; height:auto; margin-top:3px; padding:2px 6px; background:rgba(145,169,155,.12); color:#a8c4b2; font-size:.48rem; letter-spacing:.08em; box-shadow:none; }
+.ops-core { left:calc(50% - 56px); top:calc(50% - 44px); width:112px; min-height:96px; border-color:rgba(181,201,217,.7); box-shadow:0 0 35px rgba(140,169,194,.13),0 10px 24px rgba(0,0,0,.2); }
+.ops-router { left:4%; top:4%; }
+.ops-server { right:4%; top:4%; }
+.ops-client { left:4%; bottom:4%; }
+.ops-firewall { right:4%; bottom:4%; }
+.ops-float { position:absolute; z-index:3; display:flex; flex-direction:column; gap:4px; padding:8px 10px; border:1px solid rgba(140,169,194,.22); border-radius:5px; background:rgba(14,21,27,.94); box-shadow:0 8px 22px rgba(0,0,0,.2); }
+.ops-float span { color:#8497a6; font-size:.48rem; font-weight:750; letter-spacing:.12em; }
+.ops-float strong { color:#e4edf3; font-size:.72rem; }
+.ops-float strong small { color:#91a8ba; font-size:.54rem; }
+.ops-latency { right:0; top:42%; transform:translateX(12%); }
+.ops-latency i,.ops-uptime i { position:absolute; top:8px; right:8px; width:5px; height:5px; border-radius:50%; background:#91a99b; }
+.ops-uptime { left:0; bottom:1%; transform:translateX(-4%); }
+.ops-bottomline { border-top:1px solid rgba(140,169,194,.16); font-size:.53rem; }
+.ops-bottomline span:first-child { display:flex; align-items:center; gap:7px; }
+.ops-bottomline b { width:5px; height:5px; }
+.ops-profile { display:flex; align-items:center; gap:10px; padding:12px 16px; border-top:1px solid rgba(140,169,194,.16); background:rgba(9,14,19,.42); }
+.ops-profile img { width:34px; height:34px; border:1px solid rgba(140,169,194,.5); border-radius:50%; object-fit:cover; object-position:50% 18%; }
+.ops-profile>span:nth-child(2) { display:flex; flex:1; flex-direction:column; gap:1px; }
+.ops-profile strong { color:#e4edf3; font-size:.65rem; }
+.ops-profile small { color:#8fa0ad; font-size:.56rem; }
+.ops-profile-status { color:#9db8a8; font-size:.52rem; font-weight:750; letter-spacing:.08em; }
+.project-visual { position:relative; }
+.project-visual::after { content:""; position:absolute; inset:0; pointer-events:none; background:linear-gradient(115deg,transparent 25%,rgba(140,169,194,.12) 48%,transparent 68%); transform:translateX(-120%); transition:transform .8s ease; }
+.project:hover .project-visual::after { transform:translateX(120%); }
+.project:hover .project-symbol { transform:scale(1.08); filter:drop-shadow(0 0 15px rgba(140,169,194,.3)); }
+.project-symbol { transition:transform .35s ease,filter .35s ease; }
+@media (max-width:900px) { .ops-visual { max-width:470px; } }
+@media (max-width:700px) {
+  .hero-grid { padding-block:55px 48px; gap:25px; }
+  .hero h1 { font-size:clamp(3.1rem,12vw,4.4rem); }
+  .ops-visual { justify-self:center; max-width:480px; }
+  .ops-canvas { height:285px; }
+  .ops-node { width:94px; min-height:78px; }
+  .ops-core { width:100px; min-height:88px; left:calc(50% - 50px); }
+  .ops-latency { right:-3px; }
+  .ops-uptime { left:-3px; }
+  .ops-profile-status { display:none; }
+}
+@media (max-width:390px) {
+  .ops-canvas { height:250px; }
+  .ops-node { width:82px; min-height:70px; }
+  .ops-core { width:90px; min-height:82px; left:calc(50% - 45px); }
+  .ops-node strong { font-size:.55rem; }
+  .ops-node small { font-size:.5rem; }
+  .ops-float { padding:6px 7px; }
+  .ops-latency { right:-6px; }
+  .ops-uptime { left:-6px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .ops-flow { animation:none; }
+  .project-visual::after { display:none; }
+}
+
 </style>
 </head>
 <body>
@@ -504,9 +583,27 @@ footer { background:#0a0f13; }
           </div>
           <p class="availability"><i></i><span data-fr="Ouvert aux opportunités en administration systèmes et réseaux, support IT et exploitation informatique" data-en="Open to opportunities in systems and network administration, IT support and IT operations">Ouvert aux opportunités en administration systèmes et réseaux, support IT et exploitation informatique</span></p>
         </div>
-        <div class="portrait-wrap reveal">
-          <div class="portrait-frame"><img src="./photo-profil.jpg" alt="Portrait professionnel de Mohamed Ali Tijani" fetchpriority="high"></div>
-          <div class="portrait-note"><span data-fr="Profil professionnel" data-en="Professional profile">Profil professionnel</span><span data-fr="Support informatique · Réseaux · Systèmes" data-en="IT Support · Networks · Systems">Support informatique · Réseaux · Systèmes</span></div>
+        <div class="ops-visual reveal" aria-label="Animated IT infrastructure visualization">
+          <div class="ops-topline"><span><i class="ops-live-dot"></i><span data-fr="VUE D’ENSEMBLE DU RÉSEAU" data-en="NETWORK OVERVIEW">VUE D’ENSEMBLE DU RÉSEAU</span></span><span class="ops-live">LIVE / 01</span></div>
+          <div class="ops-canvas">
+            <svg class="ops-lines" viewBox="0 0 520 340" role="img" aria-label="Network connections">
+              <defs><linearGradient id="ops-line" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6f8fa9" stop-opacity=".2"/><stop offset="1" stop-color="#b5c9d9" stop-opacity=".85"/></linearGradient></defs>
+              <path class="ops-link" d="M260 170 L115 78 M260 170 L405 78 M260 170 L115 262 M260 170 L405 262 M115 78 L405 78 M115 262 L405 262"/>
+              <path class="ops-flow" d="M260 170 L115 78 M260 170 L405 78 M260 170 L115 262 M260 170 L405 262"/>
+              <circle class="ops-packet" r="4"><animateMotion dur="3.4s" repeatCount="indefinite" path="M260 170 L115 78"/></circle>
+              <circle class="ops-packet packet-two" r="4"><animateMotion dur="4s" repeatCount="indefinite" path="M260 170 L405 262"/></circle>
+              <circle class="ops-packet packet-three" r="3"><animateMotion dur="4.5s" repeatCount="indefinite" path="M115 262 L405 78"/></circle>
+            </svg>
+            <div class="ops-node ops-core"><span class="ops-node-icon">⌘</span><strong>CORE</strong><small>10.0.0.1</small><b>ONLINE</b></div>
+            <div class="ops-node ops-router"><span class="ops-node-icon">↗</span><strong>ROUTER</strong><small>Gateway</small><b>ONLINE</b></div>
+            <div class="ops-node ops-server"><span class="ops-node-icon">▤</span><strong>SERVER</strong><small>Windows / AD</small><b>ONLINE</b></div>
+            <div class="ops-node ops-client"><span class="ops-node-icon">▣</span><strong>CLIENTS</strong><small>VLAN 10 · 20</small><b>CONNECTED</b></div>
+            <div class="ops-node ops-firewall"><span class="ops-node-icon">⬡</span><strong>FIREWALL</strong><small>Traffic rules</small><b>ACTIVE</b></div>
+            <div class="ops-float ops-latency"><span>LATENCY</span><strong>12 <small>ms</small></strong><i></i></div>
+            <div class="ops-float ops-uptime"><span>SERVICE STATUS</span><strong>All systems normal</strong><i></i></div>
+          </div>
+          <div class="ops-bottomline"><span><b></b> 5 NODES CONNECTED</span><span>TCP/IP · VLAN · WINDOWS</span></div>
+          <div class="ops-profile"><img src="./photo-profil.jpg" alt="" /><span><strong>Mohamed Ali Tijani</strong><small data-fr="Administration systèmes & réseaux" data-en="Systems & network administration">Administration systèmes & réseaux</small></span><span class="ops-profile-status">AVAILABLE</span></div>
         </div>
       </div>
     </section>
@@ -908,6 +1005,28 @@ footer { background:#0a0f13; }
     [...group.children].forEach((item, index) => {
       item.style.setProperty("--reveal-delay", Math.min(index * 65, 260) + "ms");
     });
+  });
+})();
+</script>
+
+
+<script>
+(() => {
+  const stage = document.querySelector(".ops-visual");
+  if (!stage) return;
+  const nodes = [...stage.querySelectorAll(".ops-node")];
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  let active = 0;
+  const activate = () => {
+    nodes.forEach((node,index) => node.classList.toggle("is-active", index === active));
+    active = (active + 1) % nodes.length;
+  };
+  activate();
+  window.setInterval(activate, 1450);
+  stage.addEventListener("pointermove", event => {
+    const rect = stage.getBoundingClientRect();
+    stage.style.setProperty("--pointer-x", ((event.clientX - rect.left) / rect.width * 100) + "%");
+    stage.style.setProperty("--pointer-y", ((event.clientY - rect.top) / rect.height * 100) + "%");
   });
 })();
 </script>
