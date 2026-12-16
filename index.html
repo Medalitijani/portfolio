@@ -331,7 +331,136 @@ body { background-image: radial-gradient(ellipse at 50% -22rem, rgba(140,169,194
   .project-details[open] .project-detail-grid { animation:none; }
 }
 
-  </style>
+  
+/* Directional redesign — a clearer editorial layout, not a layer of extra effects. */
+:root {
+  --content: 1200px;
+  --bg: #0d1217;
+  --surface: #151d25;
+  --surface-raised: #1c2832;
+  --line: #34424e;
+  --accent: #8eaac2;
+  --accent-strong: #c4d4e1;
+}
+body { background: #0d1217; }
+.header { background: rgba(13,18,23,.91); border-color: rgba(142,170,194,.18); }
+.nav { min-height: 78px; }
+.brand-mark { width: 40px; height: 40px; border-radius: 2px; }
+.hero {
+  min-height: min(790px, calc(100svh - 78px));
+  display: flex; align-items: center;
+  background:
+    linear-gradient(112deg, #101820 0%, #111a22 53%, #17232d 100%);
+  border-bottom-color: rgba(142,170,194,.24);
+}
+.hero-grid {
+  width: min(var(--content), calc(100% - 48px));
+  grid-template-columns: minmax(0,1.18fr) minmax(340px,.82fr);
+  gap: clamp(48px,8vw,118px);
+  padding-block: clamp(86px,11vh,140px);
+}
+.hero .eyebrow { display:flex; align-items:center; gap:14px; letter-spacing:.18em; }
+.hero .eyebrow::before { content:""; width:38px; height:1px; background:var(--accent); }
+.hero h1 {
+  max-width: 800px; margin: 30px 0 24px;
+  font-size: clamp(4.7rem,9.4vw,8.5rem);
+  line-height: .84; letter-spacing: -.095em;
+}
+.hero h1 span { color: var(--accent-strong); }
+.hero-role { max-width: 560px; margin-bottom: 14px; font-size: .98rem; letter-spacing:.015em; }
+.hero-typed { min-height: 30px; font-size: .94rem; }
+.hero-copy { max-width: 590px; font-size: .91rem; line-height: 2; }
+.actions { gap: 11px; margin-top: 30px; }
+.btn { min-height: 47px; padding: 12px 17px; border-radius: 3px; }
+.portrait-wrap {
+  min-height: 520px; justify-content: flex-end;
+  padding: 22px 24px 34px 0;
+}
+.portrait-wrap::before {
+  content:""; position:absolute; inset: 8% 0 4% 14%;
+  border:1px solid rgba(142,170,194,.34);
+  background:linear-gradient(145deg,rgba(142,170,194,.08),transparent 58%);
+}
+.portrait-wrap::after {
+  content:"SYSTEMS  /  NETWORKS"; position:absolute;
+  right:-30px; top:50%; transform:rotate(90deg) translateX(50%);
+  transform-origin:right center; color:rgba(196,212,225,.52);
+  font-size:.58rem; font-weight:700; letter-spacing:.24em;
+}
+.portrait-frame {
+  position:relative; z-index:1; width:min(390px,92%); height:470px;
+  padding:9px; border-radius:2px; border-color:rgba(196,212,225,.45);
+  background:#111a22; box-shadow:24px 24px 0 rgba(142,170,194,.08), 0 30px 80px rgba(0,0,0,.32);
+}
+.portrait-frame img { border-radius:0; filter:saturate(.78) contrast(1.04); }
+.portrait-note { z-index:2; bottom:18px; left:-8px; border-radius:2px; padding:14px 18px; }
+section.section { padding: clamp(84px,9vw,124px) 0; }
+.section-soft { background:#111920; border-color:rgba(142,170,194,.16); }
+.section-head { margin-bottom:42px; }
+.section-kicker { letter-spacing:.2em; }
+.section-title { font-size:clamp(2.8rem,5.6vw,5rem); line-height:.98; letter-spacing:-.08em; }
+.section-desc { max-width:470px; font-size:.87rem; }
+.about-grid { grid-template-columns:.95fr 1.05fr; gap:clamp(48px,9vw,130px); }
+.about-statement { font-size:clamp(2.1rem,4vw,3.4rem); line-height:1.12; }
+.edu { border-radius:2px; padding:20px; }
+.project-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+.project { border-radius:2px; background:#141c24; border-color:rgba(142,170,194,.22); }
+.project:hover { border-color:var(--accent); }
+.project:first-child {
+  grid-column:1 / -1; display:grid;
+  grid-template-columns:minmax(280px,.92fr) minmax(0,1.08fr);
+  min-height:360px;
+}
+.project:first-child .project-visual {
+  min-height:100%; border-right:1px solid var(--line); border-bottom:0;
+  background:
+    radial-gradient(ellipse at 50% 45%,rgba(142,170,194,.14),transparent 58%),
+    linear-gradient(145deg,#1a2732,#111920);
+}
+.project:first-child .project-symbol svg { width:148px; height:124px; }
+.project:first-child .project-content { justify-content:center; padding:clamp(26px,4vw,54px); }
+.project:first-child h3 { font-size:clamp(1.35rem,2.4vw,2rem); }
+.project:first-child p { max-width:540px; font-size:.84rem; }
+.project-visual { min-height:205px; background:#111a22; }
+.project-content { padding:25px; }
+.project h3 { font-size:1.12rem; }
+.project p { font-size:.8rem; }
+.project-details { border-radius:2px; }
+.project-details summary { padding:13px 14px; }
+.practice-card { border-radius:2px; padding:22px; background:#141c24; }
+.practice-index,.skill-symbol,.github-icon { border-radius:2px; }
+.skills-grid { border-color:rgba(142,170,194,.25); }
+.skill { padding-top:28px; padding-bottom:30px; }
+.github-panel { border-radius:2px; padding:28px; }
+.contact { background:linear-gradient(115deg,#111920,#17232d); }
+.contact-actions .btn { min-height:49px; }
+footer { background:#0a0f13; }
+@media (max-width:900px) {
+  .hero-grid { grid-template-columns:minmax(0,1.1fr) minmax(270px,.9fr); gap:34px; }
+  .portrait-wrap { min-height:420px; }
+  .portrait-frame { height:390px; }
+}
+@media (max-width:700px) {
+  .hero { min-height:0; }
+  .hero-grid { grid-template-columns:1fr; gap:12px; padding-block:72px 48px; }
+  .hero h1 { font-size:clamp(4.1rem,16vw,6rem); margin-top:24px; }
+  .portrait-wrap { min-height:350px; justify-content:center; padding:22px 16px 34px; }
+  .portrait-wrap::before { inset:7% 8% 4% 14%; }
+  .portrait-wrap::after { right:0; }
+  .portrait-frame { width: min(290px,78%); height:320px; }
+  .portrait-note { left:0; }
+  section.section { padding:68px 0; }
+  .section-title { font-size:clamp(2.7rem,11vw,4rem); }
+  .about-grid { grid-template-columns:1fr; gap:26px; }
+  .project:first-child { grid-column:auto; display:flex; min-height:0; }
+  .project:first-child .project-visual { min-height:190px; border-right:0; border-bottom:1px solid var(--line); }
+  .project:first-child .project-content { padding:22px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .portrait-frame { transform:none !important; }
+}
+
+</style>
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-fr="Aller au contenu principal" data-en="Skip to main content">Aller au contenu principal</a>
