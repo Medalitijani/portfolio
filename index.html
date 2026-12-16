@@ -539,7 +539,157 @@ footer { background:#0a0f13; }
   .project-visual::after { display:none; }
 }
 
-</style>
+
+/* New direction: premium IT operations editorial workspace */
+:root {
+  --bg:#0b0b0a; --surface:#141412; --surface-raised:#1d1b16;
+  --text:#f2f0e9; --muted:#aaa69b; --subtle:#777267; --line:#353127;
+  --accent:#c5a15a; --accent-strong:#e1c17b; --content:1180px;
+}
+html,body { background:#0b0b0a; }
+body { color:var(--text); background-image:radial-gradient(ellipse at 78% 8%,rgba(197,161,90,.075),transparent 34rem); }
+.header { background:rgba(11,11,10,.94); border-color:#302b20; }
+.brand-mark { color:var(--accent-strong); border-color:#5a4828; border-radius:2px; }
+.nav-links a:hover,.nav-links a.active { color:var(--accent-strong); }
+.nav-links .nav-cta { border-radius:2px; }
+.language { border-radius:2px; border-color:#49402e; }
+.language button[aria-pressed="true"] { background:#332a1b; color:var(--accent-strong); }
+.hero { min-height:0; background:linear-gradient(112deg,#0d0d0b 0%,#11100d 65%,#19150e 100%); border-color:#393021; }
+.hero::before { background:radial-gradient(circle,rgba(197,161,90,.13),rgba(197,161,90,.025) 48%,transparent 72%); }
+.hero::after { opacity:.22; background-image:linear-gradient(rgba(197,161,90,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(197,161,90,.09) 1px,transparent 1px); }
+.hero-grid { grid-template-columns:minmax(0,.82fr) minmax(510px,1.18fr); gap:clamp(36px,5vw,76px); padding-block:76px 82px; }
+.hero h1 { max-width:600px; margin:20px 0 16px; font-size:clamp(3rem,5.4vw,5rem); line-height:.98; letter-spacing:-.075em; }
+.hero h1 span,.hero-role,.hero-typed { color:var(--accent-strong); }
+.hero-copy { max-width:510px; font-size:.86rem; line-height:1.9; }
+.eyebrow,.section-kicker { color:var(--accent); letter-spacing:.17em; }
+.hero .eyebrow::before,.section-kicker::before { background:var(--accent); }
+.btn { border-radius:2px; border-color:#49402e; }
+.btn:hover { border-color:var(--accent); background:#201b12; }
+.btn-primary,.filter[aria-pressed="true"] { border-color:var(--accent); background:var(--accent); color:#17130b; }
+.btn-primary:hover { border-color:var(--accent-strong); background:var(--accent-strong); color:#17130b; }
+.availability i { background:var(--accent); box-shadow:0 0 12px rgba(197,161,90,.45); }
+.workbench { position:relative; min-width:0; overflow:hidden; border:1px solid #65512e; background:#10100e; box-shadow:0 28px 90px rgba(0,0,0,.42),0 0 0 7px rgba(197,161,90,.025); }
+.workbench::before { content:""; position:absolute; inset:0; pointer-events:none; background:linear-gradient(135deg,rgba(197,161,90,.08),transparent 32%); }
+.wb-head,.wb-toolbar,.wb-bottom { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:13px 17px; }
+.wb-head { border-bottom:1px solid #383124; }
+.wb-brand { display:flex; align-items:center; gap:10px; }
+.wb-mark { display:grid; width:34px; height:34px; place-items:center; border:1px solid #735c32; color:var(--accent-strong); font-size:.67rem; font-weight:800; letter-spacing:-.04em; }
+.wb-brand strong,.wb-brand small { display:block; }
+.wb-brand strong { color:#e8e1d2; font-size:.65rem; letter-spacing:.14em; }
+.wb-brand small { margin-top:2px; color:#827969; font-size:.53rem; letter-spacing:.1em; }
+.wb-session,.wb-toolbar,.wb-bottom { color:#8f8879; font-size:.53rem; font-weight:700; letter-spacing:.12em; }
+.wb-session { display:flex; align-items:center; gap:7px; }
+.wb-session i,.wb-dot { width:6px; height:6px; border-radius:50%; background:var(--accent); box-shadow:0 0 10px rgba(197,161,90,.6); }
+.wb-toolbar { padding-block:10px; border-bottom:1px solid #28251e; background:#14130f; }
+.wb-path b { padding-inline:6px; color:var(--accent); }
+.wb-tabs { display:grid; grid-template-columns:repeat(3,1fr); border-bottom:1px solid #393124; }
+.wb-tab { display:flex; align-items:center; justify-content:center; gap:9px; min-height:45px; border:0; border-right:1px solid #302b22; border-bottom:2px solid transparent; background:transparent; color:#8e887b; font-size:.7rem; font-weight:700; cursor:pointer; transition:background .2s,color .2s,border-color .2s; }
+.wb-tab:last-child { border-right:0; }
+.wb-tab>span:first-child { color:#71664e; font-size:.57rem; }
+.wb-tab:hover,.wb-tab.is-selected { border-bottom-color:var(--accent); background:rgba(197,161,90,.07); color:var(--accent-strong); }
+.wb-content { min-height:300px; padding:20px 22px 15px; }
+.wb-view[hidden] { display:none; }
+.wb-view { animation:wb-appear .28s ease both; }
+.wb-view-head { display:flex; align-items:flex-end; justify-content:space-between; gap:12px; }
+.wb-overline { color:var(--accent); font-size:.55rem; font-weight:800; letter-spacing:.16em; }
+.wb-view-head h3 { margin:5px 0 0; color:#f0eadc; font-size:1.08rem; font-weight:650; letter-spacing:-.035em; }
+.wb-tag { padding:5px 8px; border:1px solid #54452b; color:#cbb47f; font-size:.52rem; font-weight:700; letter-spacing:.1em; }
+.wb-network { position:relative; height:210px; margin-top:8px; }
+.wb-network svg { position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
+.wb-wire { fill:none; stroke:#635333; stroke-width:1.2; }
+.wb-wire-flow { stroke:#d0ad62; stroke-width:1.5; stroke-dasharray:4 8; animation:wb-flow 5s linear infinite; }
+.wb-device { position:absolute; display:flex; min-width:100px; flex-direction:column; align-items:center; gap:2px; padding:8px 10px; border:1px solid #5b4a2c; background:#17150f; box-shadow:0 8px 22px rgba(0,0,0,.25); }
+.wb-device-icon { color:var(--accent-strong); font-size:1.05rem; line-height:1.1; }
+.wb-device b { color:#e6dfcf; font-size:.57rem; letter-spacing:.08em; }
+.wb-device small { color:#948a75; font-size:.52rem; }
+.wb-gateway { top:0; left:calc(50% - 54px); }
+.wb-switch { top:82px; left:calc(50% - 60px); border-color:#b18d4d; }
+.wb-vlan { top:145px; min-width:92px; padding:6px 7px; }
+.wb-vlan-a { left:4%; }.wb-vlan-b { left:calc(50% - 46px); }.wb-vlan-c { right:4%; }
+.wb-footline { display:flex; align-items:center; justify-content:space-between; gap:12px; padding-top:11px; border-top:1px solid #302b22; color:#817a6d; font-size:.5rem; font-weight:700; letter-spacing:.1em; }
+.wb-footline>span:first-child { display:flex; align-items:center; gap:7px; }
+.wb-server-layout { display:grid; grid-template-columns:1fr 1fr; gap:18px; min-height:208px; align-items:center; padding:12px 3px; }
+.wb-rack { display:grid; gap:7px; padding:10px; border:1px solid #4b402b; background:#15140f; }
+.wb-rack-unit { display:grid; grid-template-columns:8px 1fr auto; align-items:center; gap:8px; padding:9px; border:1px solid #393226; background:#1b1912; }
+.wb-rack-unit i { width:6px; height:6px; border-radius:50%; background:var(--accent); box-shadow:0 0 8px rgba(197,161,90,.5); }
+.wb-rack-unit b { color:#e6dfcf; font-size:.61rem; }
+.wb-rack-unit span { grid-column:2; color:#8b8270; font-size:.48rem; letter-spacing:.08em; }
+.wb-rack-unit em { grid-column:3; grid-row:1 / span 2; color:#c8a966; font-size:.48rem; font-style:normal; }
+.wb-system-notes { display:grid; gap:8px; }
+.wb-system-notes p { margin:0; padding-bottom:7px; border-bottom:1px solid #302b22; color:#c9c1b1; font-size:.61rem; }
+.wb-system-notes p b { margin-right:8px; color:var(--accent); font-size:.55rem; }
+.wb-ticket-list { display:grid; gap:8px; min-height:208px; align-content:center; padding:12px 0; }
+.wb-ticket { display:grid; grid-template-columns:42px 1fr auto; align-items:center; gap:10px; padding:11px 12px; border:1px solid #393226; background:#17160f; }
+.wb-ticket-id { color:var(--accent); font-size:.61rem; font-weight:800; }
+.wb-ticket b,.wb-ticket small { display:block; }
+.wb-ticket b { color:#e7e0d1; font-size:.64rem; font-weight:650; }
+.wb-ticket small { margin-top:3px; color:#827969; font-size:.48rem; letter-spacing:.1em; }
+.wb-state { padding:4px 6px; border:1px solid #66512e; color:#d2b16a; font-size:.46rem; font-style:normal; font-weight:800; letter-spacing:.07em; }
+.state-progress { border-color:#62553b; color:#c4b17e; }.state-done { border-color:#655c47; color:#c9c0a8; }
+.wb-bottom { border-top:1px solid #383124; background:#0c0c0a; font-size:.48rem; }
+.wb-bottom b { color:var(--accent); }.wb-bottom strong { color:var(--accent-strong); }
+section.section { padding:76px 0; }
+.section-soft { background:#11110e; border-color:#302b20; }
+.section-title { font-size:clamp(2rem,3.8vw,3.25rem); letter-spacing:-.065em; }
+.section-title em { color:var(--accent-strong); }
+.about-statement span { color:var(--accent-strong); }
+.edu,.practice-card,.project,.github-panel { border-radius:2px; border-color:#373126; background:#14130f; }
+.edu small,.practice-num { color:var(--accent); }
+.project-grid { gap:14px; }
+.project { position:relative; transition:transform .28s,border-color .28s,box-shadow .28s; }
+.project:hover { transform:translateY(-5px); border-color:#94743b; box-shadow:0 18px 42px rgba(0,0,0,.28); }
+.project-visual { min-height:190px; border-color:#332d21; background:radial-gradient(ellipse at 50% 60%,rgba(197,161,90,.12),transparent 64%),#11110e; }
+.project-visual::before { opacity:.55; background-image:linear-gradient(rgba(197,161,90,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(197,161,90,.075) 1px,transparent 1px); }
+.project-symbol { color:var(--accent-strong); }
+.project-symbol svg { filter:drop-shadow(0 0 16px rgba(197,161,90,.12)); }
+.project h3 { font-size:1.06rem; }
+.project-details { border-radius:2px; background:#11110e; border-color:#393226; }
+.project-details-plus { border-radius:2px; color:var(--accent); }
+.project-links a { color:var(--accent-strong); }
+.filter { border-radius:2px; border-color:#49402e; }
+.practice-index,.skill-symbol,.github-icon { border-radius:2px; color:var(--accent); }
+.practice-card:hover,.github-panel:hover { border-color:#806536; }
+.skill-symbol { color:var(--accent); }
+.contact { background:linear-gradient(110deg,#10100d,#17130c); border-color:#383124; }
+.contact .section-title em { color:var(--accent-strong); }
+footer { background:#090908; border-color:#302b20; }
+.back-to-top { border-radius:2px; border-color:#65512e; color:var(--accent-strong); }
+@keyframes wb-flow { to { stroke-dashoffset:-48; } }
+@keyframes wb-appear { from { opacity:0; transform:translateY(5px); } to { opacity:1; transform:none; } }
+@media(max-width:1000px) {
+ .hero-grid { grid-template-columns:minmax(0,1fr); gap:36px; }
+ .hero-grid>.reveal:first-child { max-width:760px; }
+ .workbench { width:100%; }
+}
+@media(max-width:700px) {
+ .hero-grid { padding-block:52px 58px; }
+ .hero h1 { font-size:clamp(3rem,12vw,4.3rem); }
+ .wb-head,.wb-toolbar,.wb-bottom { padding-inline:12px; }
+ .wb-content { padding:17px 13px 13px; min-height:290px; }
+ .wb-clock { display:none; }
+ .wb-network { transform:scale(.96); transform-origin:top center; }
+ .wb-device { min-width:78px; padding:6px 5px; }
+ .wb-vlan { min-width:72px; }
+ .wb-vlan-a { left:0; }.wb-vlan-b { left:calc(50% - 36px); }.wb-vlan-c { right:0; }
+ .wb-device b { font-size:.48rem; }.wb-device small { font-size:.45rem; }
+ .wb-server-layout { grid-template-columns:1fr; gap:10px; }
+ .wb-system-notes { grid-template-columns:1fr 1fr; gap:7px; }
+ .wb-ticket { grid-template-columns:34px 1fr; }.wb-state { grid-column:2; justify-self:start; }
+ .wb-footline { font-size:.44rem; }
+}
+@media(max-width:420px) {
+ .wb-session { font-size:0; }.wb-session i { width:7px;height:7px; }
+ .wb-tab { gap:5px; font-size:.62rem; }.wb-tab>span:first-child { font-size:.5rem; }
+ .wb-network { margin-inline:-8px; }
+ .wb-device { min-width:68px; }.wb-vlan { min-width:65px; }
+ .wb-vlan-a { left:-2%; }.wb-vlan-c { right:-2%; }
+ .wb-footline { align-items:flex-start; flex-direction:column; }
+}
+@media(prefers-reduced-motion:reduce) {
+ .wb-wire-flow { animation:none; }.wb-view { animation:none; }
+}
+
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-fr="Aller au contenu principal" data-en="Skip to main content">Aller au contenu principal</a>
@@ -583,27 +733,52 @@ footer { background:#0a0f13; }
           </div>
           <p class="availability"><i></i><span data-fr="Ouvert aux opportunités en administration systèmes et réseaux, support IT et exploitation informatique" data-en="Open to opportunities in systems and network administration, IT support and IT operations">Ouvert aux opportunités en administration systèmes et réseaux, support IT et exploitation informatique</span></p>
         </div>
-        <div class="ops-visual reveal" aria-label="Animated IT infrastructure visualization">
-          <div class="ops-topline"><span><i class="ops-live-dot"></i><span data-fr="VUE D’ENSEMBLE DU RÉSEAU" data-en="NETWORK OVERVIEW">VUE D’ENSEMBLE DU RÉSEAU</span></span><span class="ops-live">LIVE / 01</span></div>
-          <div class="ops-canvas">
-            <svg class="ops-lines" viewBox="0 0 520 340" role="img" aria-label="Network connections">
-              <defs><linearGradient id="ops-line" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6f8fa9" stop-opacity=".2"/><stop offset="1" stop-color="#b5c9d9" stop-opacity=".85"/></linearGradient></defs>
-              <path class="ops-link" d="M260 170 L115 78 M260 170 L405 78 M260 170 L115 262 M260 170 L405 262 M115 78 L405 78 M115 262 L405 262"/>
-              <path class="ops-flow" d="M260 170 L115 78 M260 170 L405 78 M260 170 L115 262 M260 170 L405 262"/>
-              <circle class="ops-packet" r="4"><animateMotion dur="3.4s" repeatCount="indefinite" path="M260 170 L115 78"/></circle>
-              <circle class="ops-packet packet-two" r="4"><animateMotion dur="4s" repeatCount="indefinite" path="M260 170 L405 262"/></circle>
-              <circle class="ops-packet packet-three" r="3"><animateMotion dur="4.5s" repeatCount="indefinite" path="M115 262 L405 78"/></circle>
-            </svg>
-            <div class="ops-node ops-core"><span class="ops-node-icon">⌘</span><strong>CORE</strong><small>10.0.0.1</small><b>ONLINE</b></div>
-            <div class="ops-node ops-router"><span class="ops-node-icon">↗</span><strong>ROUTER</strong><small>Gateway</small><b>ONLINE</b></div>
-            <div class="ops-node ops-server"><span class="ops-node-icon">▤</span><strong>SERVER</strong><small>Windows / AD</small><b>ONLINE</b></div>
-            <div class="ops-node ops-client"><span class="ops-node-icon">▣</span><strong>CLIENTS</strong><small>VLAN 10 · 20</small><b>CONNECTED</b></div>
-            <div class="ops-node ops-firewall"><span class="ops-node-icon">⬡</span><strong>FIREWALL</strong><small>Traffic rules</small><b>ACTIVE</b></div>
-            <div class="ops-float ops-latency"><span>LATENCY</span><strong>12 <small>ms</small></strong><i></i></div>
-            <div class="ops-float ops-uptime"><span>SERVICE STATUS</span><strong>All systems normal</strong><i></i></div>
+        <div class="workbench reveal" aria-label="Interactive IT operations workspace">
+          <div class="wb-head">
+            <div class="wb-brand"><span class="wb-mark">MT</span><span><strong>OPERATIONS DESK</strong><small>PERSONAL IT LAB / PORTFOLIO</small></span></div>
+            <span class="wb-session"><i></i> DEMO ENVIRONMENT</span>
           </div>
-          <div class="ops-bottomline"><span><b></b> 5 NODES CONNECTED</span><span>TCP/IP · VLAN · WINDOWS</span></div>
-          <div class="ops-profile"><img src="./photo-profil.jpg" alt="" /><span><strong>Mohamed Ali Tijani</strong><small data-fr="Administration systèmes & réseaux" data-en="Systems & network administration">Administration systèmes & réseaux</small></span><span class="ops-profile-status">AVAILABLE</span></div>
+          <div class="wb-toolbar">
+            <span class="wb-path">WORKSPACE <b>/</b> OVERVIEW</span>
+            <span class="wb-clock">IT FIELD NOTES&nbsp; — &nbsp;TUNIS</span>
+          </div>
+          <div class="wb-tabs" role="tablist" aria-label="Explore IT disciplines">
+            <button class="wb-tab is-selected" type="button" role="tab" aria-selected="true" data-wb-tab="network"><span>01</span><span data-fr="Réseaux" data-en="Network">Réseaux</span></button>
+            <button class="wb-tab" type="button" role="tab" aria-selected="false" data-wb-tab="systems"><span>02</span><span data-fr="Systèmes" data-en="Systems">Systèmes</span></button>
+            <button class="wb-tab" type="button" role="tab" aria-selected="false" data-wb-tab="support"><span>03</span><span data-fr="Support" data-en="Helpdesk">Support</span></button>
+          </div>
+          <div class="wb-content">
+            <section class="wb-view is-visible" data-wb-view="network" role="tabpanel">
+              <div class="wb-view-head"><div><span class="wb-overline">NETWORK / TOPOLOGY</span><h3 data-fr="Infrastructure réseau" data-en="Network infrastructure">Infrastructure réseau</h3></div><span class="wb-tag">VLAN · TCP/IP</span></div>
+              <div class="wb-network">
+                <svg viewBox="0 0 540 210" aria-hidden="true"><path d="M270 35V78M270 78L100 142M270 78L270 142M270 78L440 142M100 142H440" class="wb-wire"/><path d="M270 35V78L100 142M270 78V142M270 78L440 142" class="wb-wire wb-wire-flow"/></svg>
+                <div class="wb-device wb-gateway"><span class="wb-device-icon">⌁</span><b>GATEWAY</b><small>192.168.1.1</small></div>
+                <div class="wb-device wb-switch"><span class="wb-device-icon">▤</span><b>CORE SWITCH</b><small>802.1Q</small></div>
+                <div class="wb-device wb-vlan wb-vlan-a"><span class="wb-device-icon">◫</span><b>VLAN 10</b><small>STAFF</small></div>
+                <div class="wb-device wb-vlan wb-vlan-b"><span class="wb-device-icon">◫</span><b>VLAN 20</b><small>MANAGEMENT</small></div>
+                <div class="wb-device wb-vlan wb-vlan-c"><span class="wb-device-icon">◫</span><b>VLAN 30</b><small>GUEST</small></div>
+              </div>
+              <div class="wb-footline"><span><i class="wb-dot"></i> <span data-fr="Schéma de laboratoire" data-en="Lab topology">Schéma de laboratoire</span></span><span>SEGMENTATION / DHCP / ACL</span></div>
+            </section>
+            <section class="wb-view" data-wb-view="systems" role="tabpanel" hidden>
+              <div class="wb-view-head"><div><span class="wb-overline">SYSTEMS / WINDOWS</span><h3 data-fr="Environnement systèmes" data-en="Systems environment">Environnement systèmes</h3></div><span class="wb-tag">WINDOWS / AD</span></div>
+              <div class="wb-server-layout">
+                <div class="wb-rack"><div class="wb-rack-unit"><i></i><b>DC-01</b><span>ACTIVE DIRECTORY</span><em>READY</em></div><div class="wb-rack-unit"><i></i><b>FS-01</b><span>FILE SERVICES</span><em>READY</em></div><div class="wb-rack-unit"><i></i><b>DHCP-01</b><span>IP ADDRESSING</span><em>READY</em></div></div>
+                <div class="wb-system-notes"><span class="wb-overline">ADMINISTRATION NOTES</span><p><b>01</b> Group Policy &amp; security</p><p><b>02</b> User and group management</p><p><b>03</b> DHCP scope configuration</p><p><b>04</b> PowerShell routines</p></div>
+              </div>
+              <div class="wb-footline"><span><i class="wb-dot"></i> <span data-fr="Environnement de démonstration" data-en="Demonstration environment">Environnement de démonstration</span></span><span>AD DS / GPO / POWERSHELL</span></div>
+            </section>
+            <section class="wb-view" data-wb-view="support" role="tabpanel" hidden>
+              <div class="wb-view-head"><div><span class="wb-overline">SERVICE DESK / QUEUE</span><h3 data-fr="Suivi des demandes" data-en="Support request queue">Suivi des demandes</h3></div><span class="wb-tag">HELPDESK APP</span></div>
+              <div class="wb-ticket-list">
+                <div class="wb-ticket"><span class="wb-ticket-id">#024</span><span><b data-fr="Accès au compte utilisateur" data-en="User account access">Accès au compte utilisateur</b><small>ACCOUNT / ACCESS</small></span><em class="wb-state state-open">OPEN</em></div>
+                <div class="wb-ticket"><span class="wb-ticket-id">#023</span><span><b data-fr="Diagnostic de connectivité" data-en="Connectivity diagnosis">Diagnostic de connectivité</b><small>NETWORK</small></span><em class="wb-state state-progress">IN PROGRESS</em></div>
+                <div class="wb-ticket"><span class="wb-ticket-id">#022</span><span><b data-fr="Configuration de messagerie" data-en="Email configuration">Configuration de messagerie</b><small>SOFTWARE</small></span><em class="wb-state state-done">RESOLVED</em></div>
+              </div>
+              <div class="wb-footline"><span><i class="wb-dot"></i> <span data-fr="Exemples d’interface — données fictives" data-en="Interface examples — sample data">Exemples d’interface — données fictives</span></span><span>TRIAGE / PRIORITY / RESOLUTION</span></div>
+            </section>
+          </div>
+          <div class="wb-bottom"><span>MOHAMED ALI TIJANI <b>·</b> IT SUPPORT &amp; SYSTEMS</span><span>WORKSPACE <strong>01—03</strong></span></div>
         </div>
       </div>
     </section>
@@ -1028,6 +1203,37 @@ footer { background:#0a0f13; }
     stage.style.setProperty("--pointer-x", ((event.clientX - rect.left) / rect.width * 100) + "%");
     stage.style.setProperty("--pointer-y", ((event.clientY - rect.top) / rect.height * 100) + "%");
   });
+})();
+</script>
+
+
+<script>
+(() => {
+  const desk = document.querySelector(".workbench");
+  if (!desk) return;
+  const tabs = [...desk.querySelectorAll("[data-wb-tab]")];
+  const views = [...desk.querySelectorAll("[data-wb-view]")];
+  tabs.forEach(tab => tab.addEventListener("click", () => {
+    const selected = tab.dataset.wbTab;
+    tabs.forEach(item => {
+      const active = item === tab;
+      item.classList.toggle("is-selected", active);
+      item.setAttribute("aria-selected", String(active));
+      item.tabIndex = active ? 0 : -1;
+    });
+    views.forEach(view => {
+      const active = view.dataset.wbView === selected;
+      view.hidden = !active;
+      view.classList.toggle("is-visible", active);
+    });
+  }));
+  tabs.forEach((tab,index) => tab.addEventListener("keydown", event => {
+    if (!["ArrowLeft","ArrowRight"].includes(event.key)) return;
+    event.preventDefault();
+    const next = (index + (event.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length;
+    tabs[next].focus();
+    tabs[next].click();
+  }));
 })();
 </script>
 
