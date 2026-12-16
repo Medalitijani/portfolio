@@ -271,6 +271,66 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .project.filter-enter { animation: none !important; }
 }
 
+  
+/* Art direction pass: editorial rhythm, depth and precision interactions. */
+:root { --accent: #8ca9c2; --accent-strong: #c1d2df; --hairline: rgba(177,198,214,.16); }
+::selection { background: rgba(140,169,194,.28); color: var(--text); }
+body { background-image: radial-gradient(ellipse at 50% -22rem, rgba(140,169,194,.055), transparent 52rem); }
+.header { background: rgba(16,20,24,.82); }
+.brand-mark { position: relative; overflow: hidden; }
+.brand-mark::after { content:""; position:absolute; inset:-50% auto -50% -35%; width:28%; transform:rotate(25deg); background:linear-gradient(90deg,transparent,rgba(193,210,223,.28),transparent); animation: mark-sheen 7s ease-in-out infinite; }
+.nav-links a:not(.nav-cta) { position:relative; }
+.nav-links a:not(.nav-cta)::after { content:""; position:absolute; right:0; bottom:-5px; left:0; height:1px; background:var(--accent); transform:scaleX(0); transform-origin:left; transition:transform .24s ease; }
+.nav-links a:not(.nav-cta):hover::after, .nav-links a.active::after { transform:scaleX(1); }
+.hero-grid { position:relative; }
+.hero .eyebrow::before, .section-kicker::before { content:""; display:inline-block; width:22px; height:1px; margin:0 9px 3px 0; background:currentColor; opacity:.8; }
+.hero h1 { max-width: 780px; font-size:clamp(3.65rem,7.8vw,6.4rem); letter-spacing:-.082em; }
+.hero h1 span { text-shadow:0 0 42px rgba(140,169,194,.12); }
+.hero-copy { max-width: 570px; }
+.portrait-wrap::before { content:""; position:absolute; width:min(360px,90%); height:390px; border:1px solid var(--hairline); border-radius:8px; transform:translate(15px,12px); pointer-events:none; }
+.portrait-frame { position:relative; z-index:1; }
+.portrait-frame::after { content:""; position:absolute; inset:7px; border:1px solid rgba(255,255,255,.08); border-radius:4px; pointer-events:none; }
+.portrait-note { z-index:2; }
+.section-head { position:relative; }
+.section-title { text-wrap:balance; }
+.project-grid { perspective:1100px; }
+.project { transform-style:preserve-3d; will-change:transform; transition:transform .28s cubic-bezier(.2,.75,.25,1),border-color .2s ease,box-shadow .28s ease; }
+.project:hover { transform:perspective(1100px) rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg)) translateY(-5px); border-color:rgba(140,169,194,.72); box-shadow:0 20px 44px rgba(0,0,0,.24); }
+.project-visual { position:relative; isolation:isolate; }
+.project-visual::before { content:""; position:absolute; inset:0; z-index:-1; opacity:.45; background-image:linear-gradient(rgba(140,169,194,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(140,169,194,.07) 1px,transparent 1px); background-size:26px 26px; mask-image:radial-gradient(ellipse at center,#000,transparent 78%); }
+.project-visual::after { content:""; position:absolute; top:0; bottom:0; left:-35%; width:24%; transform:skewX(-18deg); background:linear-gradient(90deg,transparent,rgba(193,210,223,.055),transparent); transition:left .65s cubic-bezier(.2,.75,.25,1); pointer-events:none; }
+.project:hover .project-visual::after { left:120%; }
+.project-content { position:relative; }
+.project h3 { letter-spacing:-.035em; }
+.project-details summary { transition:color .18s ease; }
+.project-details summary:hover { color:var(--accent-strong); }
+.project-details[open] .project-detail-grid { animation: detail-in .28s ease both; }
+.filter { position:relative; overflow:hidden; }
+.filter[aria-pressed="true"] { box-shadow:0 4px 18px rgba(140,169,194,.12); }
+.btn { position:relative; overflow:hidden; }
+.btn::after { content:""; position:absolute; inset:0; transform:translateX(-120%); background:linear-gradient(100deg,transparent,rgba(255,255,255,.13),transparent); transition:transform .55s ease; pointer-events:none; }
+.btn:hover::after { transform:translateX(120%); }
+.reveal.visible { transition-delay:var(--reveal-delay,0ms); }
+.practice-card, .skill, .edu, .github-panel { box-shadow:0 1px 0 rgba(255,255,255,.015) inset; }
+.practice-card:hover { box-shadow:0 14px 30px rgba(0,0,0,.16); }
+.skill { position:relative; }
+.skill::after { content:""; position:absolute; right:17px; bottom:0; left:0; height:1px; background:var(--accent); transform:scaleX(0); transform-origin:left; transition:transform .28s ease; }
+.skill:hover::after { transform:scaleX(1); }
+.contact .section-title em { text-shadow:0 0 36px rgba(140,169,194,.13); }
+.back-to-top { backdrop-filter:blur(12px); }
+@keyframes mark-sheen { 0%,65% { left:-35%; } 100% { left:130%; } }
+@keyframes detail-in { from { opacity:0; transform:translateY(-5px); } to { opacity:1; transform:translateY(0); } }
+@media (max-width:700px) {
+  .hero h1 { font-size:clamp(3.25rem,14vw,4.8rem); }
+  .portrait-wrap::before { width:260px; height:315px; transform:translate(10px,9px); }
+  .project:hover { transform:translateY(-3px); }
+}
+@media (prefers-reduced-motion:reduce) {
+  .brand-mark::after { animation:none; }
+  .project:hover { transform:none; }
+  .project-details[open] .project-detail-grid { animation:none; }
+}
+
   </style>
 </head>
 <body>
@@ -678,6 +738,50 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
       });
     })();
   </script>
+
+
+<script>
+(() => {
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const finePointer = window.matchMedia("(pointer:fine)").matches;
+  if (reduced) return;
+
+  // Gentle 3D tilt is limited to project cards and resets as soon as the pointer leaves.
+  if (finePointer) {
+    document.querySelectorAll(".project").forEach(card => {
+      card.addEventListener("pointermove", event => {
+        const rect = card.getBoundingClientRect();
+        const px = (event.clientX - rect.left) / rect.width;
+        const py = (event.clientY - rect.top) / rect.height;
+        card.style.setProperty("--tilt-x", ((.5 - py) * 2.2).toFixed(2) + "deg");
+        card.style.setProperty("--tilt-y", ((px - .5) * 2.8).toFixed(2) + "deg");
+      });
+      card.addEventListener("pointerleave", () => {
+        card.style.setProperty("--tilt-x", "0deg");
+        card.style.setProperty("--tilt-y", "0deg");
+      });
+    });
+
+    // Magnetic response stays subtle so controls remain easy to target.
+    document.querySelectorAll(".hero .btn, .contact-actions .btn").forEach(button => {
+      button.addEventListener("pointermove", event => {
+        const rect = button.getBoundingClientRect();
+        const x = event.clientX - rect.left - rect.width / 2;
+        const y = event.clientY - rect.top - rect.height / 2;
+        button.style.transform = "translate(" + (x * .055).toFixed(1) + "px," + (y * .08).toFixed(1) + "px)";
+      });
+      button.addEventListener("pointerleave", () => { button.style.transform = ""; });
+    });
+  }
+
+  // Stagger sibling reveals for a deliberate, editorial rhythm.
+  document.querySelectorAll(".project-grid, .practice-grid, .skills-grid, .education").forEach(group => {
+    [...group.children].forEach((item, index) => {
+      item.style.setProperty("--reveal-delay", Math.min(index * 65, 260) + "ms");
+    });
+  });
+})();
+</script>
 
 </body>
 </html>
