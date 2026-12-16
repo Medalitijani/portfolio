@@ -568,66 +568,7 @@ body { color:var(--text); background-image:radial-gradient(ellipse at 78% 8%,rgb
 .btn-primary,.filter[aria-pressed="true"] { border-color:var(--accent); background:var(--accent); color:#17130b; }
 .btn-primary:hover { border-color:var(--accent-strong); background:var(--accent-strong); color:#17130b; }
 .availability i { background:var(--accent); box-shadow:0 0 12px rgba(197,161,90,.45); }
-.workbench { position:relative; min-width:0; overflow:hidden; border:1px solid #65512e; background:#10100e; box-shadow:0 28px 90px rgba(0,0,0,.42),0 0 0 7px rgba(197,161,90,.025); }
-.workbench::before { content:""; position:absolute; inset:0; pointer-events:none; background:linear-gradient(135deg,rgba(197,161,90,.08),transparent 32%); }
-.wb-head,.wb-toolbar,.wb-bottom { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:13px 17px; }
-.wb-head { border-bottom:1px solid #383124; }
-.wb-brand { display:flex; align-items:center; gap:10px; }
-.wb-mark { display:grid; width:34px; height:34px; place-items:center; border:1px solid #735c32; color:var(--accent-strong); font-size:.67rem; font-weight:800; letter-spacing:-.04em; }
-.wb-brand strong,.wb-brand small { display:block; }
-.wb-brand strong { color:#e8e1d2; font-size:.65rem; letter-spacing:.14em; }
-.wb-brand small { margin-top:2px; color:#827969; font-size:.53rem; letter-spacing:.1em; }
-.wb-session,.wb-toolbar,.wb-bottom { color:#8f8879; font-size:.53rem; font-weight:700; letter-spacing:.12em; }
-.wb-session { display:flex; align-items:center; gap:7px; }
-.wb-session i,.wb-dot { width:6px; height:6px; border-radius:50%; background:var(--accent); box-shadow:0 0 10px rgba(197,161,90,.6); }
-.wb-toolbar { padding-block:10px; border-bottom:1px solid #28251e; background:#14130f; }
-.wb-path b { padding-inline:6px; color:var(--accent); }
-.wb-tabs { display:grid; grid-template-columns:repeat(3,1fr); border-bottom:1px solid #393124; }
-.wb-tab { display:flex; align-items:center; justify-content:center; gap:9px; min-height:45px; border:0; border-right:1px solid #302b22; border-bottom:2px solid transparent; background:transparent; color:#8e887b; font-size:.7rem; font-weight:700; cursor:pointer; transition:background .2s,color .2s,border-color .2s; }
-.wb-tab:last-child { border-right:0; }
-.wb-tab>span:first-child { color:#71664e; font-size:.57rem; }
-.wb-tab:hover,.wb-tab.is-selected { border-bottom-color:var(--accent); background:rgba(197,161,90,.07); color:var(--accent-strong); }
-.wb-content { min-height:300px; padding:20px 22px 15px; }
-.wb-view[hidden] { display:none; }
-.wb-view { animation:wb-appear .28s ease both; }
-.wb-view-head { display:flex; align-items:flex-end; justify-content:space-between; gap:12px; }
-.wb-overline { color:var(--accent); font-size:.55rem; font-weight:800; letter-spacing:.16em; }
-.wb-view-head h3 { margin:5px 0 0; color:#f0eadc; font-size:1.08rem; font-weight:650; letter-spacing:-.035em; }
-.wb-tag { padding:5px 8px; border:1px solid #54452b; color:#cbb47f; font-size:.52rem; font-weight:700; letter-spacing:.1em; }
-.wb-network { position:relative; height:210px; margin-top:8px; }
-.wb-network svg { position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
-.wb-wire { fill:none; stroke:#635333; stroke-width:1.2; }
-.wb-wire-flow { stroke:#d0ad62; stroke-width:1.5; stroke-dasharray:4 8; animation:wb-flow 5s linear infinite; }
-.wb-device { position:absolute; display:flex; min-width:100px; flex-direction:column; align-items:center; gap:2px; padding:8px 10px; border:1px solid #5b4a2c; background:#17150f; box-shadow:0 8px 22px rgba(0,0,0,.25); }
-.wb-device-icon { color:var(--accent-strong); font-size:1.05rem; line-height:1.1; }
-.wb-device b { color:#e6dfcf; font-size:.57rem; letter-spacing:.08em; }
-.wb-device small { color:#948a75; font-size:.52rem; }
-.wb-gateway { top:0; left:calc(50% - 54px); }
-.wb-switch { top:82px; left:calc(50% - 60px); border-color:#b18d4d; }
-.wb-vlan { top:145px; min-width:92px; padding:6px 7px; }
-.wb-vlan-a { left:4%; }.wb-vlan-b { left:calc(50% - 46px); }.wb-vlan-c { right:4%; }
-.wb-footline { display:flex; align-items:center; justify-content:space-between; gap:12px; padding-top:11px; border-top:1px solid #302b22; color:#817a6d; font-size:.5rem; font-weight:700; letter-spacing:.1em; }
-.wb-footline>span:first-child { display:flex; align-items:center; gap:7px; }
-.wb-server-layout { display:grid; grid-template-columns:1fr 1fr; gap:18px; min-height:208px; align-items:center; padding:12px 3px; }
-.wb-rack { display:grid; gap:7px; padding:10px; border:1px solid #4b402b; background:#15140f; }
-.wb-rack-unit { display:grid; grid-template-columns:8px 1fr auto; align-items:center; gap:8px; padding:9px; border:1px solid #393226; background:#1b1912; }
-.wb-rack-unit i { width:6px; height:6px; border-radius:50%; background:var(--accent); box-shadow:0 0 8px rgba(197,161,90,.5); }
-.wb-rack-unit b { color:#e6dfcf; font-size:.61rem; }
-.wb-rack-unit span { grid-column:2; color:#8b8270; font-size:.48rem; letter-spacing:.08em; }
-.wb-rack-unit em { grid-column:3; grid-row:1 / span 2; color:#c8a966; font-size:.48rem; font-style:normal; }
-.wb-system-notes { display:grid; gap:8px; }
-.wb-system-notes p { margin:0; padding-bottom:7px; border-bottom:1px solid #302b22; color:#c9c1b1; font-size:.61rem; }
-.wb-system-notes p b { margin-right:8px; color:var(--accent); font-size:.55rem; }
-.wb-ticket-list { display:grid; gap:8px; min-height:208px; align-content:center; padding:12px 0; }
-.wb-ticket { display:grid; grid-template-columns:42px 1fr auto; align-items:center; gap:10px; padding:11px 12px; border:1px solid #393226; background:#17160f; }
-.wb-ticket-id { color:var(--accent); font-size:.61rem; font-weight:800; }
-.wb-ticket b,.wb-ticket small { display:block; }
-.wb-ticket b { color:#e7e0d1; font-size:.64rem; font-weight:650; }
-.wb-ticket small { margin-top:3px; color:#827969; font-size:.48rem; letter-spacing:.1em; }
-.wb-state { padding:4px 6px; border:1px solid #66512e; color:#d2b16a; font-size:.46rem; font-style:normal; font-weight:800; letter-spacing:.07em; }
 .state-progress { border-color:#62553b; color:#c4b17e; }.state-done { border-color:#655c47; color:#c9c0a8; }
-.wb-bottom { border-top:1px solid #383124; background:#0c0c0a; font-size:.48rem; }
-.wb-bottom b { color:var(--accent); }.wb-bottom strong { color:var(--accent-strong); }
 section.section { padding:76px 0; }
 .section-soft { background:#11110e; border-color:#302b20; }
 .section-title { font-size:clamp(2rem,3.8vw,3.25rem); letter-spacing:-.065em; }
@@ -654,43 +595,20 @@ section.section { padding:76px 0; }
 .contact .section-title em { color:var(--accent-strong); }
 footer { background:#090908; border-color:#302b20; }
 .back-to-top { border-radius:2px; border-color:#65512e; color:var(--accent-strong); }
-@keyframes wb-flow { to { stroke-dashoffset:-48; } }
-@keyframes wb-appear { from { opacity:0; transform:translateY(5px); } to { opacity:1; transform:none; } }
 @media(max-width:1000px) {
  .hero-grid { grid-template-columns:minmax(0,1fr); gap:36px; }
  .hero-grid>.reveal:first-child { max-width:760px; }
- .workbench { width:100%; }
 }
 @media(max-width:700px) {
  .hero-grid { padding-block:52px 58px; }
  .hero h1 { font-size:clamp(3rem,12vw,4.3rem); }
- .wb-head,.wb-toolbar,.wb-bottom { padding-inline:12px; }
- .wb-content { padding:17px 13px 13px; min-height:290px; }
- .wb-clock { display:none; }
- .wb-network { transform:scale(.96); transform-origin:top center; }
- .wb-device { min-width:78px; padding:6px 5px; }
- .wb-vlan { min-width:72px; }
- .wb-vlan-a { left:0; }.wb-vlan-b { left:calc(50% - 36px); }.wb-vlan-c { right:0; }
- .wb-device b { font-size:.48rem; }.wb-device small { font-size:.45rem; }
- .wb-server-layout { grid-template-columns:1fr; gap:10px; }
- .wb-system-notes { grid-template-columns:1fr 1fr; gap:7px; }
- .wb-ticket { grid-template-columns:34px 1fr; }.wb-state { grid-column:2; justify-self:start; }
- .wb-footline { font-size:.44rem; }
 }
 @media(max-width:420px) {
- .wb-session { font-size:0; }.wb-session i { width:7px;height:7px; }
- .wb-tab { gap:5px; font-size:.62rem; }.wb-tab>span:first-child { font-size:.5rem; }
- .wb-network { margin-inline:-8px; }
- .wb-device { min-width:68px; }.wb-vlan { min-width:65px; }
- .wb-vlan-a { left:-2%; }.wb-vlan-c { right:-2%; }
- .wb-footline { align-items:flex-start; flex-direction:column; }
 }
 @media(prefers-reduced-motion:reduce) {
- .wb-wire-flow { animation:none; }.wb-view { animation:none; }
 }
 
   
-/* ART DIRECTION — editorial technical fieldbook */
 :root{--bg:#0b0a08;--surface:#14120e;--surface-raised:#1d1912;--text:#f1eadb;--muted:#b3a995;--subtle:#82765f;--line:#3c3324;--accent:#b99552;--accent-strong:#e0c58e;--content:1220px;--radius:2px;--shadow:0 24px 70px rgba(0,0,0,.42)}
 body{background:#0b0a08;color:#f1eadb}
 .header{background:rgba(11,10,8,.94);border-color:#302719}
@@ -709,29 +627,6 @@ body{background:#0b0a08;color:#f1eadb}
 .btn-primary{background:#b99552;border-color:#b99552;color:#100d08}
 .btn-primary:hover{background:#e0c58e;border-color:#e0c58e}
 .availability i{background:#b99552;box-shadow:0 0 10px #b9955266}
-.fieldbook{position:relative;min-width:0;overflow:hidden;border:1px solid #71582f;background:#100e0a;box-shadow:0 32px 90px #0009,0 0 0 1px #b9955218;isolation:isolate}
-.fieldbook:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at var(--pointer-x,70%) var(--pointer-y,40%),#b995521b,transparent 55%)}
-.fieldbook-top,.fieldbook-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 19px;color:#9b8a6a;font-size:.57rem;font-weight:750;letter-spacing:.16em}
-.fieldbook-top{border-bottom:1px solid #3c3324}
-.fieldbook-mark{color:#e0c58e;font-size:.9rem;letter-spacing:.04em}.fieldbook-mark span{padding:0 5px;color:#8d7040}
-.fieldbook-tabs{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid #403522}
-.fieldbook-tabs .wb-tab{min-height:54px;border:0;border-right:1px solid #403522;border-bottom:2px solid transparent;background:transparent;color:#93856b;font-size:.7rem;letter-spacing:.02em}
-.fieldbook-tabs .wb-tab:last-child{border-right:0}
-.fieldbook-tabs .wb-tab>span:first-child{color:#b99552;font-size:.61rem}
-.fieldbook-tabs .wb-tab:hover,.fieldbook-tabs .wb-tab.is-selected{border-bottom-color:#d2ad67;background:#b9955210;color:#f0dfbd}
-.fieldbook-stage{position:relative;min-height:400px;padding:23px 22px 16px;background:linear-gradient(145deg,#15120d,#0e0c09 70%)}
-.fieldbook-stage:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;background:linear-gradient(90deg,transparent 49.9%,#b9955220 50%,transparent 50.1%)}
-.fieldbook-stage .wb-view[hidden]{display:none}
-.fieldbook-stage .wb-view{position:relative;min-height:355px;animation:field-in .5s cubic-bezier(.2,.7,.2,1) both}
-.fieldbook-index{position:absolute;top:-8px;right:2px;color:#b995521c;font-size:9rem;font-weight:800;line-height:1;letter-spacing:-.1em;pointer-events:none}
-.fieldbook-meta{position:relative;z-index:1;display:flex;justify-content:space-between;gap:12px;color:#b99552;font-size:.55rem;font-weight:750;letter-spacing:.15em}
-.fieldbook-art{position:relative;z-index:1;display:block;width:100%;height:auto;max-height:285px;margin:8px auto 0;overflow:visible}
-.fieldbook-art .field-line{stroke-dasharray:7 8;animation:field-flow 8s linear infinite}
-.fieldbook-caption{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:6px;padding-top:13px;border-top:1px solid #413623}
-.fieldbook-caption strong{color:#e7dbc4;font-size:.77rem;font-weight:600}
-.fieldbook-caption span{color:#9d8963;font-size:.55rem;font-weight:750;letter-spacing:.12em}
-.fieldbook-bottom{border-top:1px solid #3c3324;background:#0b0907}
-.fieldbook-bottom b{color:#e0c58e}
 @keyframes field-flow{to{stroke-dashoffset:-120}}
 @keyframes field-in{from{opacity:0;transform:translateY(9px) scale(.99)}to{opacity:1;transform:none}}
 section.section{padding:88px 0}
@@ -761,12 +656,34 @@ section.section{padding:88px 0}
 .contact .section-title em{color:#d4b574}
 footer{background:#080706;border-color:#302719}
 .back-to-top{border-radius:2px;border-color:#806536;color:#e0c58e}
-@media(max-width:1050px){.hero-grid{grid-template-columns:1fr;gap:34px}.hero-grid>.reveal:first-child{max-width:760px}.fieldbook{width:100%}.fieldbook-stage{min-height:370px}}
-@media(max-width:700px){.hero-grid{padding-block:52px 58px}.hero h1{font-size:clamp(3rem,12vw,4.2rem)}.fieldbook-top,.fieldbook-bottom{padding-inline:12px;font-size:.48rem}.fieldbook-stage{min-height:315px;padding:18px 12px 12px}.fieldbook-stage .wb-view{min-height:280px}.fieldbook-index{font-size:6rem}.fieldbook-art{max-height:225px}.fieldbook-meta{font-size:.45rem}.fieldbook-caption strong{font-size:.65rem}.fieldbook-caption span{font-size:.46rem}.project-featured{grid-template-columns:1fr}.project-featured .project-visual{min-height:210px;border-right:0;border-bottom:1px solid #403522}.project-grid{grid-template-columns:1fr}.project-visual{min-height:190px}}
-@media(max-width:420px){.fieldbook-tabs .wb-tab{gap:5px;font-size:.57rem}.fieldbook-stage{min-height:280px}.fieldbook-stage .wb-view{min-height:245px}.fieldbook-art{max-height:190px}.fieldbook-meta{letter-spacing:.08em}.fieldbook-caption{align-items:flex-start;flex-direction:column;gap:5px}}
-@media(prefers-reduced-motion:reduce){.fieldbook-stage .wb-view,.fieldbook-art .field-line{animation:none}}
 
-  </style>
+  
+/* PREMIUM PERSONAL DESIGN: charcoal, ivory, restrained gold */
+:root{--bg:#0c0b09;--surface:#14120f;--surface-raised:#1c1914;--text:#f2eee6;--muted:#b9b1a3;--subtle:#887e6d;--line:#393126;--accent:#bd9957;--accent-strong:#dfc18a;--content:1180px;--radius:3px;--shadow:0 22px 60px rgba(0,0,0,.38)}
+html,body{background:#0c0b09;color:#f2eee6}body{font-size:14px;line-height:1.75}.container{width:min(1180px,calc(100% - 64px))}
+.header{background:rgba(12,11,9,.94);border-color:#30291f;backdrop-filter:blur(16px)}.brand-mark{border:1px solid #80683f;color:#dfc18a;border-radius:2px}.nav-links a{color:#bdb5a8}.nav-links a:hover,.nav-links a.active{color:#dfc18a}.nav-links .nav-cta{border:1px solid #695333;border-radius:2px}.language button[aria-pressed=true]{background:#bd9957;color:#15110a;border-radius:2px}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid #393126;background:radial-gradient(ellipse at 78% 44%,rgba(189,153,87,.105),transparent 34%),linear-gradient(115deg,#0c0b09,#151109)}
+.hero:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.12;background-image:linear-gradient(rgba(189,153,87,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(189,153,87,.13) 1px,transparent 1px);background-size:74px 74px;mask-image:linear-gradient(90deg,transparent 35%,#000)}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(350px,.92fr);align-items:center;gap:clamp(48px,7vw,100px);padding-block:76px 86px}
+.eyebrow{display:flex;align-items:center;gap:12px;color:#bd9957;font-size:.62rem;font-weight:750;letter-spacing:.19em}.eyebrow-line{width:32px;height:1px;background:#bd9957}
+.hero h1{margin:24px 0 18px;color:#f2eee6;font-size:clamp(3.4rem,6.2vw,5.15rem);font-weight:720;line-height:.98;letter-spacing:-.075em}.hero h1 .hero-surname{color:#e4d8c3}.hero h1 .hero-period{color:#bd9957}
+.hero-role{margin:0;color:#dfc18a;font-size:1.02rem;font-weight:650}.hero-specialties{margin:8px 0 0;color:#a79c89;font-size:.68rem;font-weight:650;letter-spacing:.1em;text-transform:uppercase}.hero-copy{max-width:590px;margin:23px 0 0;color:#bcb4a7;font-size:.88rem;line-height:1.95}
+.actions{display:flex;flex-wrap:wrap;gap:11px;margin-top:27px}.btn{display:inline-flex;min-height:46px;align-items:center;justify-content:center;gap:17px;padding:11px 17px;border:1px solid #51432d;border-radius:2px;background:transparent;color:#e9e1d3;font-size:.72rem;font-weight:700;transition:all .25s}.btn:hover{transform:translateY(-3px);border-color:#bd9957;background:#1a1711}.btn-primary{border-color:#bd9957;background:#bd9957;color:#17120a}.btn-primary:hover{border-color:#dfc18a;background:#dfc18a;color:#17120a}.btn-arrow{font-size:.95rem;transition:transform .25s}.btn:hover .btn-arrow{transform:translate(2px,-2px)}
+.hero-foot{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:34px;padding-top:17px;border-top:1px solid #393126}.availability{display:flex;align-items:center;gap:9px;margin:0;color:#aaa18f;font-size:.67rem}.availability i{width:6px;height:6px;border-radius:50%;background:#c5a15a;box-shadow:0 0 0 4px #c5a15a19}.hero-socials{display:flex;gap:15px}.hero-socials a{color:#c6bdae;font-size:.65rem;font-weight:750;letter-spacing:.1em}.hero-socials a:hover{color:#dfc18a}.hero-socials a span{color:#bd9957}
+.hero-portrait-column{position:relative;max-width:480px;width:100%;justify-self:end}.portrait-index{display:flex;justify-content:space-between;margin:0 0 12px;color:#9b8b6f;font-size:.57rem;font-weight:750;letter-spacing:.17em}.portrait-index span:first-child{color:#bd9957}
+.portrait-composition{position:relative;isolation:isolate;width:100%;max-width:420px;margin:auto;transform:translate3d(var(--portrait-x,0),var(--portrait-y,0),0);transition:transform .35s}.portrait-backplate{position:absolute;z-index:-1;inset:17px -17px -17px 17px;border:1px solid #80683f;background:linear-gradient(145deg,#241e13,#12100c);transition:transform .45s}.portrait-frame{position:relative;width:100%;height:clamp(390px,43vw,485px);overflow:hidden;border:1px solid #80683f;background:#18140e;box-shadow:0 28px 70px #0009}.portrait-frame:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,transparent 58%,rgba(7,6,5,.36))}.portrait-frame img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;filter:saturate(.82) contrast(1.04);transition:transform .7s,filter .7s}.portrait-composition:hover .portrait-frame img{transform:scale(1.035);filter:saturate(.96) contrast(1.04)}.portrait-composition:hover .portrait-backplate{transform:translate(5px,5px)}
+.portrait-stamp{position:absolute;top:22px;right:-18px;display:flex;align-items:center;gap:7px;padding:10px 12px;border:1px solid #8d7140;background:#100e0a;color:#e4c78e;font-size:.63rem;font-weight:800;letter-spacing:.12em;box-shadow:0 10px 30px #0008}.portrait-stamp i{width:17px;height:1px;background:#bd9957}.portrait-caption{position:absolute;right:0;bottom:0;left:0;display:flex;justify-content:space-between;gap:12px;padding:16px 18px;color:#e8deca;font-size:.55rem;font-weight:750;letter-spacing:.14em}.portrait-side-note{margin:29px 0 0;text-align:right;color:#a99c84;font-size:.7rem;font-style:italic}.hero-bottom-rule{position:absolute;right:0;bottom:0;left:0;display:flex;justify-content:space-between;padding:11px max(32px,calc((100vw - 1180px)/2));border-top:1px solid #393126;color:#82765f;font-size:.52rem;font-weight:750;letter-spacing:.17em}
+section.section{padding:88px 0}.section-soft{border-block:1px solid #393126;background:#100e0b}.section-kicker{color:#bd9957;font-size:.62rem;font-weight:750;letter-spacing:.18em}.section-head{margin-bottom:38px}.section-title{font-size:clamp(2.15rem,4vw,3.25rem);font-weight:700;letter-spacing:-.065em;line-height:1.08}.section-title em,.about-statement span{color:#dfc18a}.section-desc{color:#b4ac9f;font-size:.82rem;line-height:1.85}.about-grid{gap:76px}.about-statement{font-size:clamp(1.8rem,3vw,2.5rem);line-height:1.22}.about-copy p{color:#bcb4a7}
+.edu,.practice-card,.github-panel{border:1px solid #393126;border-radius:2px;background:#14120f;box-shadow:none}.edu:hover,.practice-card:hover,.github-panel:hover{border-color:#8c7040;transform:translateY(-3px)}.edu small,.edu-symbol,.practice-num,.project-detail-item strong{color:#bd9957}
+.filters{gap:8px}.filter{border:1px solid #51432d;border-radius:2px;background:transparent;color:#c6bdaf}.filter:hover{border-color:#bd9957;color:#f0e6d4}.filter[aria-pressed=true]{border-color:#bd9957;background:#bd9957;color:#17120a}
+.project-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.project{overflow:hidden;border:1px solid #393126;border-radius:2px;background:#14120f;box-shadow:0 12px 36px #0003;transition:transform .3s,border-color .3s,box-shadow .3s}.project-featured{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);min-height:360px}.project-featured .project-visual{min-height:100%;border-right:1px solid #393126;border-bottom:0}.project-visual{min-height:230px;background:radial-gradient(ellipse at 50% 48%,#bd99571b,transparent 62%),#100e0b}.project-symbol{color:#d2b476}.project-content{padding:25px}.project h3{color:#f0e9dc;font-size:1.12rem}.project p{color:#b8b0a3;font-size:.8rem;line-height:1.8}.project-stack span{border-color:#403727;background:#19160f;color:#c7b99e}.project-details{border-color:#403727;background:#100e0b}.project-details summary{color:#e0d3bb}.project-detail-grid,.project-detail-item{border-color:#403727}.project-detail-item p{color:#aaa193}.project-links a{color:#d4b77f}.project:hover{transform:translateY(-5px);border-color:#977644;box-shadow:0 24px 52px #0007}
+.practice-card:hover,.github-panel:hover{border-color:#8b6b37}.practice-index,.skill-symbol,.github-icon{border-radius:2px;color:#c5a15a}.contact{border-color:#393126;background:radial-gradient(ellipse at 75% 45%,#bd995714,transparent 48%),#100e0b}.contact .section-title em{color:#dfc18a}footer{background:#090807;border-color:#30291f}.back-to-top{border:1px solid #80683f;border-radius:2px;color:#e0c58e;background:#14110c}
+@media(max-width:980px){.hero-grid{grid-template-columns:minmax(0,1fr) minmax(300px,.82fr);gap:42px;padding-block:64px 78px}.hero h1{font-size:clamp(3.1rem,6vw,4.35rem)}.portrait-frame{height:400px}.about-grid{gap:42px}}
+@media(max-width:760px){.container{width:min(1180px,calc(100% - 38px))}.hero-grid{grid-template-columns:1fr;gap:42px;padding-block:52px 74px}.hero-copy-column{max-width:650px}.hero h1{font-size:clamp(3.15rem,11vw,4.5rem)}.hero-portrait-column{width:min(100%,440px);justify-self:center}.portrait-frame{height:clamp(350px,95vw,460px)}.portrait-side-note{margin-top:25px}.hero-bottom-rule{padding-inline:19px}section.section{padding:68px 0}.project-grid{grid-template-columns:1fr}.project-featured{grid-template-columns:1fr}.project-featured .project-visual{min-height:230px;border-right:0;border-bottom:1px solid #393126}.section-head{align-items:flex-start;flex-direction:column;gap:15px}}
+@media(max-width:420px){.container{width:calc(100% - 32px)}.hero h1{font-size:3.05rem}.hero-foot{align-items:flex-start;flex-direction:column;gap:12px}.portrait-stamp{right:-7px}.portrait-caption{padding:12px;font-size:.47rem}.hero-bottom-rule{font-size:.44rem;padding-inline:16px}.actions .btn{flex:1}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}.portrait-composition{transform:none!important}}
+
+</style>
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-fr="Aller au contenu principal" data-en="Skip to main content">Aller au contenu principal</a>
@@ -776,12 +693,6 @@ footer{background:#080706;border-color:#302719}
       <a class="brand" href="#accueil" aria-label="Mohamed Ali Tijani — accueil" data-fr-aria-label="Mohamed Ali Tijani — accueil" data-en-aria-label="Mohamed Ali Tijani — home"><span class="brand-mark">MAT</span><span>Mohamed Ali Tijani</span></a>
       <div class="nav-right">
         <nav class="nav-links" id="main-navigation" aria-label="Navigation principale">
-          <a href="#apropos"><span class="ui-icon" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M2.8 10h14.4M10 2.5c2 2 2.8 4.5 2.8 7.5s-.8 5.5-2.8 7.5c-2-2-2.8-4.5-2.8-7.5S8 4.5 10 2.5Z"/></svg></span><span data-fr="À propos" data-en="About">À propos</span></a>
-          <a href="#projets"><span class="ui-icon" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5h7l4 4v11H5zM12 2.5v4h4M8 11h5M8 14h5"/></svg></span><span data-fr="Projets" data-en="Projects">Projets</span></a>
-          <a href="#pratique"><span class="ui-icon" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5h7l4 4v11H5zM12 2.5v4h4M8 11h5M8 14h5"/></svg></span><span data-fr="Réalisations" data-en="Practice">Réalisations</span></a>
-          <a href="#competences"><span class="ui-icon" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M2.8 10h14.4M10 2.5c2 2 2.8 4.5 2.8 7.5s-.8 5.5-2.8 7.5c-2-2-2.8-4.5-2.8-7.5S8 4.5 10 2.5Z"/></svg></span><span data-fr="Compétences" data-en="Skills">Compétences</span></a>
-          <a href="#contact"><span class="ui-icon" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="4" width="15" height="12" rx="2"/><path d="m3.5 6 6.5 5 6.5-5"/></svg></span><span data-fr="Contact" data-en="Contact">Contact</span></a>
-          <a class="nav-cta" href="https://github.com/Medalitijani" target="_blank" rel="noopener"><span class="ui-icon" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 16c-3 .9-3-1.5-4-2m8 4v-2.1c0-.7.1-1.2-.4-1.7 2.8-.3 5.7-1.4 5.7-6.2a4.8 4.8 0 0 0-1.3-3.3 4.4 4.4 0 0 0-.1-3.3s-1.1-.3-3.5 1.3a12 12 0 0 0-6.4 0C3.6 1.1 2.5 1.4 2.5 1.4a4.4 4.4 0 0 0-.1 3.3A4.8 4.8 0 0 0 1.1 8c0 4.8 2.9 5.9 5.7 6.2-.4.4-.5.9-.5 1.7V18"/></svg></span><span>GitHub</span><span class="ui-icon" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 4l6 6-6 6"/></svg></span></a>
         </nav>
         <div class="language" role="group" aria-label="Choisir la langue">
           <button type="button" data-language="fr" aria-pressed="true">FR</button>
@@ -793,81 +704,18 @@ footer{background:#080706;border-color:#302719}
   </header>
 
   <main id="main-content">
-    <section class="hero" id="accueil">
-      <div class="container hero-grid">
-        <div class="reveal">
-          <div class="eyebrow" data-fr="Portfolio / 2026 — Tunis, Tunisie" data-en="Portfolio / 2026 — Tunis, Tunisia">Portfolio / 2026 — Tunis, Tunisie</div>
-          <h1>Mohamed Ali<br>Tijani<span>.</span></h1>
-          <p class="hero-role" data-fr="Support informatique · Réseaux · Systèmes · Développement web" data-en="IT Support · Networks · Systems · Web Development">Support informatique · Réseaux · Systèmes · Développement web</p>
+    <section class="hero" id="accueil"><div class="container hero-grid">
+<div class="hero-copy-column reveal"><div class="eyebrow"><span class="eyebrow-line"></span><span data-fr="PORTFOLIO PERSONNEL · TUNIS, TUNISIE" data-en="PERSONAL PORTFOLIO · TUNIS, TUNISIA">PORTFOLIO PERSONNEL · TUNIS, TUNISIE</span></div>
+<h1>Mohamed Ali<br><span class="hero-surname">Tijani</span><span class="hero-period">.</span></h1>
+<p class="hero-role" data-fr="Administrateur systèmes et réseaux" data-en="Systems &amp; Network Administrator">Administrateur systèmes et réseaux</p>
+<p class="hero-specialties" data-fr="Support informatique&nbsp; / &nbsp;Réseaux&nbsp; / &nbsp;Systèmes" data-en="IT Support&nbsp; / &nbsp;Networking&nbsp; / &nbsp;Systems">Support informatique&nbsp; / &nbsp;Réseaux&nbsp; / &nbsp;Systèmes</p>
+<p class="hero-copy" data-fr="Titulaire d’un BTS en Informatique de Gestion de l’IPSET, je développe mes compétences en administration systèmes et réseaux à travers des projets pratiques : infrastructure, environnements Windows, dépannage réseau et support utilisateurs. Je privilégie les solutions documentées, fiables et adaptées aux besoins réels." data-en="I hold a BTS in Management Information Technology from IPSET and develop my systems and network administration skills through practical projects in infrastructure, Windows environments, network troubleshooting and user support. I focus on documented, reliable solutions that address real needs.">Titulaire d’un BTS en Informatique de Gestion de l’IPSET, je développe mes compétences en administration systèmes et réseaux à travers des projets pratiques : infrastructure, environnements Windows, dépannage réseau et support utilisateurs. Je privilégie les solutions documentées, fiables et adaptées aux besoins réels.</p>
+<div class="actions"><a class="btn btn-primary" href="#projets"><span data-fr="Explorer mes projets" data-en="Explore my work">Explorer mes projets</span><span class="btn-arrow">↗</span></a><a class="btn btn-quiet" href="./cv.html" target="_blank" rel="noopener"><span data-fr="Consulter mon CV" data-en="View my CV">Consulter mon CV</span><span class="btn-arrow">↗</span></a></div>
+<div class="hero-foot"><span class="availability"><i></i><span data-fr="À l’écoute d’opportunités professionnelles" data-en="Open to professional opportunities">À l’écoute d’opportunités professionnelles</span></span><div class="hero-socials"><a href="https://github.com/Medalitijani" target="_blank" rel="noopener">GH <span>↗</span></a><a href="https://www.linkedin.com/in/mohamed-ali-tijani-0ab3a236b/" target="_blank" rel="noopener">IN <span>↗</span></a></div></div></div>
+<div class="hero-portrait-column reveal"><div class="portrait-index"><span>01</span><span data-fr="PRÉSENTATION" data-en="INTRODUCTION">PRÉSENTATION</span></div><div class="portrait-composition"><div class="portrait-backplate"></div><div class="portrait-frame"><img src="./photo-profil.jpg" alt="Portrait professionnel de Mohamed Ali Tijani" fetchpriority="high"></div><div class="portrait-stamp"><span>MAT</span><i></i><span>IT</span></div><div class="portrait-caption"><span data-fr="SYSTÈMES · RÉSEAUX · SUPPORT" data-en="SYSTEMS · NETWORKS · SUPPORT">SYSTÈMES · RÉSEAUX · SUPPORT</span><span>TUNIS / TN</span></div></div><div class="portrait-side-note" data-fr="Une approche structurée. Des solutions concrètes." data-en="A structured approach. Practical solutions.">Une approche structurée. Des solutions concrètes.</div></div>
+</div><div class="hero-bottom-rule"><span>MOHAMED ALI TIJANI</span><span>PORTFOLIO — 2026</span></div></section>
 
-          <p class="hero-typed" aria-live="polite"><span id="typed-title">Administrateur systèmes et réseaux</span><span class="typed-caret" aria-hidden="true"></span></p>
-          <p class="hero-copy" data-fr="Titulaire d’un BTS en Informatique de Gestion de l’IPSET, je construis mon parcours autour de l’administration systèmes et réseaux. Mes projets couvrent la conception d’infrastructures, la segmentation VLAN, le dépannage TCP/IP, les environnements Windows et la création d’outils IT. Chaque réalisation est documentée avec ses choix techniques, ses tests et son périmètre réel." data-en="I hold a BTS in Management Information Technology from IPSET and am building my career around systems and network administration. My projects cover infrastructure design, VLAN segmentation, TCP/IP troubleshooting, Windows environments and IT tools. Each project documents its technical decisions, tests and actual scope.">Titulaire d’un BTS en Informatique de Gestion obtenu à l’IPSET, je m’intéresse particulièrement à l’administration des systèmes et des réseaux. À travers mes projets, je mets en pratique la configuration d’infrastructures, le dépannage réseau, l’administration des environnements Windows et le développement d’outils web. Je veille à documenter chaque réalisation et à présenter les solutions techniques mises en œuvre.</p>
-          <div class="actions">
-            <a class="btn btn-primary" href="#projets"><span class="ui-icon" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5h7l4 4v11H5zM12 2.5v4h4M8 11h5M8 14h5"/></svg></span><span data-fr="Découvrir mes projets" data-en="Explore my projects">Découvrir mes projets</span><span class="ui-icon" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 4l6 6-6 6"/></svg></span></a>
-            <a class="btn" href="https://github.com/Medalitijani" target="_blank" rel="noopener"><span class="ui-icon" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 16c-3 .9-3-1.5-4-2m8 4v-2.1c0-.7.1-1.2-.4-1.7 2.8-.3 5.7-1.4 5.7-6.2a4.8 4.8 0 0 0-1.3-3.3 4.4 4.4 0 0 0-.1-3.3s-1.1-.3-3.5 1.3a12 12 0 0 0-6.4 0C3.6 1.1 2.5 1.4 2.5 1.4a4.4 4.4 0 0 0-.1 3.3A4.8 4.8 0 0 0 1.1 8c0 4.8 2.9 5.9 5.7 6.2-.4.4-.5.9-.5 1.7V18"/></svg></span><span>GitHub</span><span class="ui-icon" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 4l6 6-6 6"/></svg></span></a>
-            <a class="btn" href="https://www.linkedin.com/in/mohamed-ali-tijani-0ab3a236b/" target="_blank" rel="noopener"><span class="ui-icon" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7v9M4 4.2v.1M8 16V7h3v1.3A3.2 3.2 0 0 1 14 6.8c2.2 0 3 1.4 3 3.7V16M8 10.2c0-1.8 1.2-3.4 3.1-3.4"/></svg></span><span>LinkedIn</span><span class="ui-icon" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 4l6 6-6 6"/></svg></span></a>
-            <a class="btn" href="./cv.html" target="_blank" rel="noopener" aria-label="Consulter mon CV" data-fr-aria-label="Consulter mon CV" data-en-aria-label="View my CV"><span class="ui-icon" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5h7l4 4v11H5zM12 2.5v4h4M8 11h5M8 14h5"/></svg></span><span data-fr="Consulter mon CV" data-en="View my CV">Consulter mon CV</span><span class="ui-icon" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 4l6 6-6 6"/></svg></span></a>
-          </div>
-          <p class="availability"><i></i><span data-fr="Ouvert aux opportunités en administration systèmes et réseaux, support IT et exploitation informatique" data-en="Open to opportunities in systems and network administration, IT support and IT operations">Ouvert aux opportunités en administration systèmes et réseaux, support IT et exploitation informatique</span></p>
-        </div>
-        <div class="workbench reveal fieldbook" aria-label="Interactive selected project studies">
-          <div class="fieldbook-top"><span>SELECTED WORK / 2026</span><span class="fieldbook-mark">MAT<span>—</span>IT</span><span>01 — 03</span></div>
-          <div class="fieldbook-tabs" role="tablist" aria-label="Choose a project study">
-            <button class="wb-tab is-selected" type="button" role="tab" aria-selected="true" data-wb-tab="network"><span>01</span><span data-fr="Infrastructure" data-en="Infrastructure">Infrastructure</span></button>
-            <button class="wb-tab" type="button" role="tab" aria-selected="false" data-wb-tab="systems"><span>02</span><span data-fr="Systèmes" data-en="Systems">Systèmes</span></button>
-            <button class="wb-tab" type="button" role="tab" aria-selected="false" data-wb-tab="support"><span>03</span><span data-fr="Support IT" data-en="IT Support">Support IT</span></button>
-          </div>
-          <div class="fieldbook-stage">
-            <section class="wb-view is-visible" data-wb-view="network" role="tabpanel">
-              <div class="fieldbook-index">01</div>
-              <div class="fieldbook-meta"><span>NETWORK ENGINEERING</span><span>VLAN / 802.1Q / ACL</span></div>
-              <svg class="fieldbook-art network-art" viewBox="0 0 620 360" role="img" aria-label="Abstract network infrastructure diagram">
-                <defs><pattern id="netgrid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b99552" stroke-opacity=".13" stroke-width=".7"/></pattern></defs>
-                <rect width="620" height="360" fill="url(#netgrid)"/>
-                <g fill="none" stroke="#c5a15a" stroke-width="1.4"><path class="field-line" d="M310 70V142M310 142L112 246M310 142V246M310 142L508 246"/><path d="M112 246H508" stroke-opacity=".25"/></g>
-                <g fill="#15120d" stroke="#c5a15a" stroke-width="1.2"><rect x="255" y="28" width="110" height="54"/><rect x="246" y="126" width="128" height="56"/><rect x="48" y="228" width="128" height="58"/><rect x="246" y="228" width="128" height="58"/><rect x="444" y="228" width="128" height="58"/></g>
-                <g fill="#e7d7b7" font-family="Arial,sans-serif" text-anchor="middle"><text x="310" y="51" font-size="10" letter-spacing="2">GATEWAY</text><text x="310" y="66" font-size="9" fill="#b99552">192.168.1.1</text><text x="310" y="150" font-size="11" letter-spacing="2">CORE SWITCH</text><text x="310" y="166" font-size="9" fill="#b99552">802.1Q TRUNK</text><text x="112" y="252" font-size="11">VLAN 10</text><text x="112" y="269" font-size="9" fill="#b99552">STAFF</text><text x="310" y="252" font-size="11">VLAN 20</text><text x="310" y="269" font-size="9" fill="#b99552">MANAGEMENT</text><text x="508" y="252" font-size="11">VLAN 30</text><text x="508" y="269" font-size="9" fill="#b99552">GUEST</text></g>
-                <g fill="#c5a15a"><circle cx="310" cy="142" r="3"/><circle cx="112" cy="246" r="3"/><circle cx="310" cy="246" r="3"/><circle cx="508" cy="246" r="3"/></g>
-                <text x="20" y="337" fill="#8d8068" font-size="9" letter-spacing="2">SMALL BUSINESS NETWORK / 20 USERS</text>
-              </svg>
-              <div class="fieldbook-caption"><strong>Designing a segmented business network.</strong><span>01 / NETWORK</span></div>
-            </section>
-            <section class="wb-view" data-wb-view="systems" role="tabpanel" hidden>
-              <div class="fieldbook-index">02</div>
-              <div class="fieldbook-meta"><span>SYSTEMS ADMINISTRATION</span><span>WINDOWS / AD / POWERSHELL</span></div>
-              <svg class="fieldbook-art systems-art" viewBox="0 0 620 360" role="img" aria-label="Technical server rack illustration">
-                <defs><pattern id="sysgrid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b99552" stroke-opacity=".13" stroke-width=".7"/></pattern></defs><rect width="620" height="360" fill="url(#sysgrid)"/>
-                <g transform="translate(166 38)" stroke="#c5a15a" fill="#15120d"><rect x="0" y="0" width="288" height="276"/><rect x="17" y="18" width="254" height="65"/><rect x="17" y="103" width="254" height="65"/><rect x="17" y="188" width="254" height="65"/></g>
-                <g fill="#c5a15a"><circle cx="205" cy="88" r="4"/><circle cx="205" cy="173" r="4"/><circle cx="205" cy="258" r="4"/></g>
-                <g fill="#e7d7b7" font-family="Arial,sans-serif"><text x="224" y="68" font-size="12" letter-spacing="2">DIRECTORY SERVICES</text><text x="224" y="153" font-size="12" letter-spacing="2">GROUP POLICY</text><text x="224" y="238" font-size="12" letter-spacing="2">AUTOMATION</text><text x="224" y="82" font-size="9" fill="#b99552">USERS / GROUPS / OU</text><text x="224" y="167" font-size="9" fill="#b99552">BASELINE / SECURITY</text><text x="224" y="252" font-size="9" fill="#b99552">POWERSHELL / TASKS</text></g>
-                <g fill="none" stroke="#c5a15a" stroke-opacity=".6"><path d="M454 70h78v210h-78M166 70H92v210h74" stroke-dasharray="3 6"/></g>
-                <text x="20" y="337" fill="#8d8068" font-size="9" letter-spacing="2">DOCUMENTED LAB / WINDOWS ENVIRONMENT</text>
-              </svg>
-              <div class="fieldbook-caption"><strong>Structuring a reliable Windows environment.</strong><span>02 / SYSTEMS</span></div>
-            </section>
-            <section class="wb-view" data-wb-view="support" role="tabpanel" hidden>
-              <div class="fieldbook-index">03</div>
-              <div class="fieldbook-meta"><span>IT SERVICE MANAGEMENT</span><span>INCIDENT / REQUEST / RESOLUTION</span></div>
-              <svg class="fieldbook-art support-art" viewBox="0 0 620 360" role="img" aria-label="Helpdesk ticket workflow illustration">
-                <defs><pattern id="supgrid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b99552" stroke-opacity=".13" stroke-width=".7"/></pattern></defs><rect width="620" height="360" fill="url(#supgrid)"/>
-                <g fill="#15120d" stroke="#c5a15a"><rect x="34" y="72" width="154" height="194"/><rect x="233" y="72" width="154" height="194"/><rect x="432" y="72" width="154" height="194"/></g>
-                <g fill="#e7d7b7" font-family="Arial,sans-serif" text-anchor="middle"><text x="111" y="105" font-size="11" letter-spacing="2">01 / REQUEST</text><text x="310" y="105" font-size="11" letter-spacing="2">02 / ASSIGN</text><text x="509" y="105" font-size="11" letter-spacing="2">03 / RESOLVE</text></g>
-                <g stroke="#b99552" stroke-width="1.2" fill="none"><path d="M188 168h45m-8-7 8 7-8 7M387 168h45m-8-7 8 7-8 7"/></g>
-                <g fill="#8d8068"><rect x="59" y="126" width="104" height="5"/><rect x="59" y="143" width="76" height="5"/><rect x="258" y="126" width="104" height="5"/><rect x="258" y="143" width="76" height="5"/><rect x="457" y="126" width="104" height="5"/><rect x="457" y="143" width="76" height="5"/></g>
-                <g fill="#c5a15a"><rect x="59" y="192" width="104" height="24"/><rect x="258" y="192" width="104" height="24"/><rect x="457" y="192" width="104" height="24"/></g>
-                <g fill="#15120d" font-family="Arial,sans-serif" text-anchor="middle" font-size="9"><text x="111" y="208">OPEN</text><text x="310" y="208">IN PROGRESS</text><text x="509" y="208">RESOLVED</text></g>
-                <text x="20" y="337" fill="#8d8068" font-size="9" letter-spacing="2">HELPDESK WORKFLOW / ROLE-BASED ACCESS</text>
-              </svg>
-              <div class="fieldbook-caption"><strong>Making IT support measurable and traceable.</strong><span>03 / SERVICE DESK</span></div>
-            </section>
-          </div>
-          <div class="fieldbook-bottom"><span>FIELD NOTES / TUNIS, TN</span><span>EXPLORE THE STUDIES <b>↗</b></span></div>
-        </div>
-      </div>
-    </section>
-
-
-    <section class="section section-soft" id="apropos">
+<section class="section section-soft" id="apropos">
       <div class="container about-grid">
         <div class="reveal">
           <div class="section-kicker" data-fr="01 / À PROPOS" data-en="01 / ABOUT">01 / À PROPOS</div>
@@ -878,8 +726,6 @@ footer{background:#080706;border-color:#302719}
           <p data-fr="J’aborde les problèmes avec une démarche structurée : comprendre le besoin, établir un diagnostic, appliquer une configuration, vérifier le résultat et documenter l’intervention. Mes laboratoires et prototypes me permettent de pratiquer cette méthode dans des contextes concrets ou simulés." data-en="I approach technical problems methodically: understand the requirement, diagnose the issue, apply a configuration, verify the result and document the work. My labs and prototypes let me practise this process in real or simulated environments.">Rigoureux et méthodique, je construis des projets personnels et des laboratoires pratiques. Je documente les configurations, les tests réalisés et les limites de chaque environnement.</p>
           <p data-fr="Langues : arabe (langue maternelle), anglais (excellent), français (bon)." data-en="Languages: Arabic (native), English (excellent), French (good).">Langues : arabe (langue maternelle), anglais (excellent), français (bon).</p>
           <div class="education">
-            <div class="edu"><div class="edu-symbol" aria-hidden="true"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="m3 12 13-7 13 7-13 7-13-7Z"/><path d="M8 15v8c5 4 11 4 16 0v-8M29 12v10"/></svg></div><small data-fr="FORMATION / 01" data-en="EDUCATION / 01">FORMATION / 01</small><strong>BTS — Informatique de Gestion</strong><span>IPSET · 2022 – 2024</span></div>
-            <div class="edu"><div class="edu-symbol" aria-hidden="true"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="5" width="22" height="22" rx="4"/><path d="M11 11h10M11 16h10M11 21h6"/></svg></div><small data-fr="FORMATION / 02" data-en="EDUCATION / 02">FORMATION / 02</small><strong>BTP — Informatique de Gestion</strong><span>IPSET · 2020 – 2022</span></div>
           </div>
         </div>
       </div>
@@ -901,47 +747,39 @@ footer{background:#080706;border-color:#302719}
         <div class="project-grid project-gallery" id="project-grid">
           <article class="project project-featured reveal" data-category="support">
             <a class="project-visual" href="https://helpdesk-app-9y13.onrender.com/" target="_blank" rel="noopener" aria-label="Ouvrir la démonstration Helpdesk" data-fr-aria-label="Ouvrir la démonstration Helpdesk" data-en-aria-label="Open the Helpdesk demo">
-              <span class="project-symbol project-symbol--helpdesk" aria-hidden="true"><svg viewBox="0 0 120 100" fill="none"><rect x="20" y="12" width="80" height="72" rx="10"/><path d="M20 30h80M34 22h.5M43 22h.5M52 22h.5"/><path d="M36 46h28M36 56h48M36 66h36"/><circle cx="82" cy="47" r="8"/><path d="m78 47 3 3 5-6"/></svg><span class="symbol-caption">TICKETS <i>●</i> WORKFLOW</span></span>
             </a>
             <div class="project-content">
               <h3 data-fr="Application Helpdesk" data-en="IT Helpdesk Application">Application Helpdesk</h3>
               <p data-fr="Application de support IT avec authentification, rôles utilisateur/technicien/administrateur, affectation des tickets, commentaires, suivi des statuts et indicateurs de traitement." data-en="IT support application with user, technician and administrator roles, ticket assignment, comments, status tracking and service dashboard metrics.">Prototype de gestion des demandes IT avec authentification, rôles, suivi des tickets et tableau de bord.</p>
               <div class="project-stack"><strong data-fr="Tech Stack :" data-en="Tech Stack:">Tech Stack :</strong><span>Node.js</span><span>Express</span><span>SQLite</span><span>JavaScript</span></div>
-              <details class="project-details"><summary><span class="detail-trigger-copy"><span class="detail-trigger-kicker" data-fr="ANALYSE DU PROJET" data-en="PROJECT DEEP DIVE">ANALYSE DU PROJET</span><span class="detail-trigger-title" data-fr="Voir l'étude technique" data-en="Explore the technical case study">Voir l'étude technique</span></span><span class="project-details-plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></summary><div class="project-detail-grid"><div class="project-detail-item"><strong data-fr="Objectif" data-en="Objective">Objectif</strong><p data-fr="Centraliser les demandes IT, leur affectation et leur résolution." data-en="Centralise IT requests, assignment and resolution.">Centraliser les demandes IT, leur affectation et leur résolution.</p></div><div class="project-detail-item"><strong data-fr="Architecture" data-en="Architecture">Architecture</strong><p data-fr="Application web Node.js et Express, interface JavaScript, base SQLite et sessions authentifiées avec trois rôles." data-en="Node.js and Express web app, JavaScript interface, SQLite database and authenticated sessions with three roles.">Application web Node.js et Express, interface JavaScript, base SQLite et sessions authentifiées avec trois rôles.</p></div><div class="project-detail-item"><strong data-fr="Fonctionnalités" data-en="Features">Fonctionnalités</strong><p data-fr="Création et filtrage des tickets, commentaires, historique, gestion des priorités et statuts, tableau de bord et export CSV." data-en="Ticket creation and filtering, comments, activity history, priority and status management, dashboard and CSV export.">Création et filtrage des tickets, commentaires, historique, gestion des priorités et statuts, tableau de bord et export CSV.</p></div><div class="project-detail-item"><strong data-fr="Vérification" data-en="Verification">Vérification</strong><p data-fr="Le dépôt comprend des tests automatisés Jest/Supertest pour l'authentification, les règles d'accès et les permissions. Démonstration publique : ne pas saisir de données réelles." data-en="The repository includes Jest/Supertest automated tests for authentication, access rules and permissions. Public demo: do not enter real data.">Le dépôt comprend des tests automatisés Jest/Supertest pour l'authentification, les règles d'accès et les permissions. Démonstration publique : ne pas saisir de données réelles.</p></div></div></details><div class="project-links"><a href="https://github.com/Medalitijani/helpdesk-app" target="_blank" rel="noopener">GitHub ↗</a><a href="https://helpdesk-app-9y13.onrender.com/" target="_blank" rel="noopener" data-fr="Démo ↗" data-en="Live demo ↗">Démo ↗</a></div>
             </div>
           </article>
           <article class="project reveal" data-category="network systems">
             <a class="project-visual" href="https://github.com/Medalitijani/small-business-it-infrastructure" target="_blank" rel="noopener" aria-label="Voir le projet Small Business IT Infrastructure sur GitHub" data-fr-aria-label="Voir le projet Small Business IT Infrastructure sur GitHub" data-en-aria-label="View the Small Business IT Infrastructure project on GitHub">
-              <span class="project-symbol project-symbol--network" aria-hidden="true"><svg viewBox="0 0 120 100" fill="none"><rect x="43" y="8" width="34" height="22" rx="5"/><rect x="8" y="68" width="30" height="20" rx="5"/><rect x="45" y="68" width="30" height="20" rx="5"/><rect x="82" y="68" width="30" height="20" rx="5"/><path d="M60 30v18M23 68V48h74v20M60 48v20"/><circle cx="60" cy="48" r="4"/></svg><span class="symbol-caption">VLAN <i>●</i> DHCP <i>●</i> ACL</span></span>
             </a>
             <div class="project-content">
               <h3 data-fr="Small Business IT Infrastructure" data-en="Small Business IT Infrastructure">Small Business IT Infrastructure</h3>
               <p data-fr="Conception d’une infrastructure pour une entreprise de 20 utilisateurs : segmentation en VLAN, routage inter-VLAN, pools DHCP, filtrage ACL et documentation des services réseau." data-en="Infrastructure design for a 20-user business: VLAN segmentation, inter-VLAN routing, DHCP scopes, ACL filtering and network-service documentation.">Architecture réseau d'une entreprise de 20 personnes : VLAN, routage inter-VLAN, DHCP, ACL et concepts Windows Server.</p>
               <div class="project-stack"><strong data-fr="Tech Stack :" data-en="Tech Stack:">Tech Stack :</strong><span>Packet Tracer</span><span>VLAN</span><span>DHCP</span><span>PowerShell</span></div>
-              <details class="project-details"><summary><span class="detail-trigger-copy"><span class="detail-trigger-kicker" data-fr="ANALYSE DU PROJET" data-en="PROJECT DEEP DIVE">ANALYSE DU PROJET</span><span class="detail-trigger-title" data-fr="Voir l'étude technique" data-en="Explore the technical case study">Voir l'étude technique</span></span><span class="project-details-plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></summary><div class="project-detail-grid"><div class="project-detail-item"><strong data-fr="Objectif" data-en="Objective">Objectif</strong><p data-fr="Modéliser l'environnement informatique d'une entreprise de 20 personnes réparties entre Staff, Management et IT." data-en="Model the IT environment of a 20-person company across Staff, Management and IT.">Modéliser l'environnement informatique d'une entreprise de 20 personnes réparties entre Staff, Management et IT.</p></div><div class="project-detail-item"><strong data-fr="Architecture" data-en="Architecture">Architecture</strong><p data-fr="Topologie Cisco Packet Tracer avec VLAN, trunk 802.1Q, routage inter-VLAN, DHCP et ACL. Volet systèmes réalisé dans le simulateur WinLab." data-en="Cisco Packet Tracer topology with VLANs, 802.1Q trunking, inter-VLAN routing, DHCP and ACLs. Systems work performed in the WinLab simulator.">Topologie Cisco Packet Tracer avec VLAN, trunk 802.1Q, routage inter-VLAN, DHCP et ACL. Volet systèmes réalisé dans le simulateur WinLab.</p></div><div class="project-detail-item"><strong data-fr="Implémentation" data-en="Implementation">Implémentation</strong><p data-fr="Documentation Active Directory, unités d'organisation, groupes et GPO ; scripts PowerShell d'inventaire, contrôle d'espace disque et création d'utilisateurs." data-en="Active Directory, OU, group and GPO documentation; PowerShell scripts for inventory, disk checks and user creation.">Documentation Active Directory, unités d'organisation, groupes et GPO ; scripts PowerShell d'inventaire, contrôle d'espace disque et création d'utilisateurs.</p></div><div class="project-detail-item"><strong data-fr="Vérification" data-en="Verification">Vérification</strong><p data-fr="Connectivité Staff vers serveur validée et accès Guest vers serveur bloqué. Scripts d'inventaire et de disque testés sous Windows 11 ; création AD vérifiée en dry-run. AD reste simulé." data-en="Staff-to-server connectivity verified and Guest-to-server access blocked. Inventory and disk scripts tested on Windows 11; AD user creation checked in dry-run. AD remains simulated.">Connectivité Staff vers serveur validée et accès Guest vers serveur bloqué. Scripts d'inventaire et de disque testés sous Windows 11 ; création AD vérifiée en dry-run. AD reste simulé.</p></div></div></details><div class="project-links"><a href="https://github.com/Medalitijani/small-business-it-infrastructure" target="_blank" rel="noopener">GitHub ↗</a></div>
             </div>
           </article>
           
           <article class="project reveal" data-category="network">
             <a class="project-visual" href="https://github.com/Medalitijani/wireshark-troubleshooting-casebook" target="_blank" rel="noopener" aria-label="Voir le Wireshark Troubleshooting Casebook sur GitHub" data-fr-aria-label="Voir le Wireshark Troubleshooting Casebook sur GitHub" data-en-aria-label="View the Wireshark Troubleshooting Casebook on GitHub">
-              <span class="project-symbol project-symbol--wireshark" aria-hidden="true"><svg viewBox="0 0 120 100" fill="none"><path d="M14 50h18l9-20 14 40 13-30 10 10h28"/><path d="M18 18h84v64H18z" opacity=".32"/><path d="M28 29h22M28 37h13M28 73h64"/></svg><span class="symbol-caption">PACKET <i>●</i> ANALYSIS</span></span>
             </a>
             <div class="project-content">
               <h3 data-fr="Wireshark Troubleshooting Casebook" data-en="Wireshark Troubleshooting Casebook">Wireshark Troubleshooting Casebook</h3>
               <p data-fr="Dossiers de dépannage basés sur l’observation des échanges DHCP, DNS, ARP, ICMP et TCP : filtres d’affichage, lecture des paquets et interprétation du comportement réseau." data-en="Troubleshooting case studies based on DHCP, DNS, ARP, ICMP and TCP traffic: display filters, packet inspection and interpretation of network behaviour.">Études pratiques de diagnostic réseau à travers l'analyse des échanges DHCP, DNS, ARP, ICMP et TCP.</p>
               <div class="project-stack"><strong data-fr="Tech Stack :" data-en="Tech Stack:">Tech Stack :</strong><span>Wireshark</span><span>TCP/IP</span><span>DHCP</span><span>DNS</span></div>
-              <details class="project-details"><summary><span class="detail-trigger-copy"><span class="detail-trigger-kicker" data-fr="ANALYSE DU PROJET" data-en="PROJECT DEEP DIVE">ANALYSE DU PROJET</span><span class="detail-trigger-title" data-fr="Voir l'étude technique" data-en="Explore the technical case study">Voir l'étude technique</span></span><span class="project-details-plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></summary><div class="project-detail-grid"><div class="project-detail-item"><strong data-fr="Objectif" data-en="Objective">Objectif</strong><p data-fr="Documenter une méthode reproductible de diagnostic réseau à partir de captures et de tests ciblés." data-en="Document a repeatable network troubleshooting method using packet captures and focused tests.">Documenter une méthode reproductible de diagnostic réseau à partir de captures et de tests ciblés.</p></div><div class="project-detail-item"><strong data-fr="Périmètre" data-en="Scope">Périmètre</strong><p data-fr="Six études de cas : DHCP, DNS, ARP, ICMP, TCP handshake et analyse d'une connexion TCP échouée." data-en="Six case studies: DHCP, DNS, ARP, ICMP, TCP handshake and failed TCP connection analysis.">Six études de cas : DHCP, DNS, ARP, ICMP, TCP handshake et analyse d'une connexion TCP échouée.</p></div><div class="project-detail-item"><strong data-fr="Méthode" data-en="Method">Méthode</strong><p data-fr="Capturer le trafic, appliquer des filtres d'affichage, examiner les paquets, interpréter les échanges puis consigner les constats et étapes de diagnostic." data-en="Capture traffic, apply display filters, inspect packets, interpret exchanges, then record findings and troubleshooting steps.">Capturer le trafic, appliquer des filtres d'affichage, examiner les paquets, interpréter les échanges puis consigner les constats et étapes de diagnostic.</p></div><div class="project-detail-item"><strong data-fr="Outils" data-en="Tools">Outils</strong><p data-fr="Wireshark, commandes Windows, ping, nslookup et curl. Les cas documentés proviennent de tests sur un PC Windows 11 et un réseau domestique, pas d'incidents clients." data-en="Wireshark, Windows commands, ping, nslookup and curl. The documented cases come from tests on a Windows 11 PC and home network, not customer incidents.">Wireshark, commandes Windows, ping, nslookup et curl. Les cas documentés proviennent de tests sur un PC Windows 11 et un réseau domestique, pas d'incidents clients.</p></div></div></details><div class="project-links"><a href="https://github.com/Medalitijani/wireshark-troubleshooting-casebook" target="_blank" rel="noopener">GitHub ↗</a></div>
             </div>
           </article>
 <article class="project reveal" data-category="web">
             <a class="project-visual" href="https://northstar-it-business-website.netlify.app/" target="_blank" rel="noopener" aria-label="Voir le site Northstar IT" data-fr-aria-label="Voir le site Northstar IT" data-en-aria-label="View the Northstar IT website">
-              <span class="project-symbol project-symbol--northstar" aria-hidden="true"><svg viewBox="0 0 120 100" fill="none"><rect x="13" y="13" width="94" height="70" rx="7"/><path d="M13 29h94M25 21h.5M34 21h.5M43 21h.5"/><path d="M38 61V42l22-10 22 10v19M48 61V49h24v12M33 70h54"/></svg><span class="symbol-caption">DIGITAL <i>●</i> PRESENCE</span></span>
             </a>
             <div class="project-content">
               <h3 data-fr="Northstar IT" data-en="Northstar IT">Northstar IT</h3>
               <p data-fr="Site vitrine responsive et bilingue, structuré pour présenter des services IT avec une interface claire, une navigation adaptée au mobile et des contenus en deux langues." data-en="Responsive bilingual business website presenting IT services through a clear interface, mobile-friendly navigation and two-language content.">Site web responsive et multilingue conçu pour présenter les services d'une entreprise informatique fictive.</p>
               <div class="project-stack"><strong data-fr="Tech Stack :" data-en="Tech Stack:">Tech Stack :</strong><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
-              <details class="project-details"><summary><span class="detail-trigger-copy"><span class="detail-trigger-kicker" data-fr="ANALYSE DU PROJET" data-en="PROJECT DEEP DIVE">ANALYSE DU PROJET</span><span class="detail-trigger-title" data-fr="Voir l'étude technique" data-en="Explore the technical case study">Voir l'étude technique</span></span><span class="project-details-plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></summary><div class="project-detail-grid"><div class="project-detail-item"><strong data-fr="Objectif" data-en="Objective">Objectif</strong><p data-fr="Créer un prototype de site vitrine responsive pour une marque fictive de services informatiques." data-en="Build a responsive business website prototype for a fictional IT services brand.">Créer un prototype de site vitrine responsive pour une marque fictive de services informatiques.</p></div><div class="project-detail-item"><strong data-fr="Architecture" data-en="Architecture">Architecture</strong><p data-fr="HTML5, CSS3 et JavaScript natif, avec une fonction Netlify côté serveur pour le traitement du formulaire et Resend pour l'e-mail." data-en="HTML5, CSS3 and vanilla JavaScript, with a Netlify serverless function for form handling and Resend for email.">HTML5, CSS3 et JavaScript natif, avec une fonction Netlify côté serveur pour le traitement du formulaire et Resend pour l'e-mail.</p></div><div class="project-detail-item"><strong data-fr="Implémentation" data-en="Implementation">Implémentation</strong><p data-fr="Navigation et contenus en français, anglais et arabe, prise en charge RTL, sections services et formulaire de contact." data-en="French, English and Arabic navigation and content, RTL support, service sections and contact form.">Navigation et contenus en français, anglais et arabe, prise en charge RTL, sections services et formulaire de contact.</p></div><div class="project-detail-item"><strong data-fr="Vérification" data-en="Verification">Vérification</strong><p data-fr="L'envoi du formulaire a été testé sur le déploiement Netlify. L'aperçu GitHub Pages est statique : sa fonction serveur de contact ne s'exécute pas. Projet de démonstration, pas une entreprise réelle." data-en="Form submission was tested on the Netlify deployment. The GitHub Pages preview is static: its server-side contact function does not run there. Demonstration project, not a real business.">L'envoi du formulaire a été testé sur le déploiement Netlify. L'aperçu GitHub Pages est statique : sa fonction serveur de contact ne s'exécute pas. Projet de démonstration, pas une entreprise réelle.</p></div></div></details><div class="project-links"><a href="https://github.com/Medalitijani/northstar-it-business-website" target="_blank" rel="noopener">GitHub ↗</a><a href="https://medalitijani.github.io/northstar-it-business-website/" target="_blank" rel="noopener" data-fr="Voir le site ↗" data-en="Visit website ↗">Voir le site ↗</a></div>
             </div>
           </article>
 
@@ -959,10 +797,6 @@ footer{background:#080706;border-color:#302719}
           <p class="section-desc" data-fr="Une approche orientée résultats : configuration, vérification et documentation. Les prototypes et environnements simulés sont clairement présentés comme tels." data-en="A results-oriented approach: configure, verify and document. Prototypes and simulated environments are clearly identified as such.">Exemples concrets issus de mes projets. Les environnements simulés et les prototypes sont identifiés comme tels dans leur documentation.</p>
         </div>
         <div class="practice-grid practice-compact">
-          <article class="practice-card reveal"><span class="practice-index" aria-hidden="true"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="4" width="22" height="24" rx="4"/><path d="M10 11h12M10 16h8M10 21h5"/><circle cx="23" cy="21" r="4"/><path d="m21 21 1.5 1.5L25 19"/></svg></span><div class="practice-body"><span class="practice-num" data-fr="SUPPORT INFORMATIQUE" data-en="IT SUPPORT">SUPPORT INFORMATIQUE</span><h3 data-fr="Gestion des demandes" data-en="Ticket management">Gestion des demandes</h3><p data-fr="Conception d’un prototype de ticketing avec rôles, affectation, suivi des demandes, commentaires et tableau de bord." data-en="Built a ticketing prototype with user roles, assignment, request tracking, comments and a dashboard.">Conception d’un prototype de ticketing avec rôles, affectation, suivi des demandes, commentaires et tableau de bord.</p></div><span class="practice-arrow" aria-hidden="true">↗</span></article>
-          <article class="practice-card reveal"><span class="practice-index" aria-hidden="true"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="11" y="3" width="10" height="8" rx="2"/><rect x="2" y="22" width="9" height="7" rx="2"/><rect x="21" y="22" width="9" height="7" rx="2"/><path d="M16 11v6M6.5 22v-5h19v5M25.5 22v-5"/></svg></span><div class="practice-body"><span class="practice-num" data-fr="RÉSEAUX" data-en="NETWORKING">RÉSEAUX</span><h3 data-fr="Segmentation et connectivité" data-en="Segmentation & connectivity">Segmentation et connectivité</h3><p data-fr="Configuration d’un laboratoire avec VLAN, routage inter-VLAN, DHCP et contrôle d’accès pour isoler le réseau invité." data-en="Configured a lab with VLANs, inter-VLAN routing, DHCP and access controls to isolate the guest network.">Configuration d’un laboratoire avec VLAN, routage inter-VLAN, DHCP et contrôle d’accès pour isoler le réseau invité.</p></div><span class="practice-arrow" aria-hidden="true">↗</span></article>
-          <article class="practice-card reveal"><span class="practice-index" aria-hidden="true"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 17h6l4-9 6 17 4-11 3 3h3"/><circle cx="16" cy="16" r="13"/></svg></span><div class="practice-body"><span class="practice-num" data-fr="DIAGNOSTIC" data-en="TROUBLESHOOTING">DIAGNOSTIC</span><h3 data-fr="Analyse de trafic" data-en="Traffic analysis">Analyse de trafic</h3><p data-fr="Étude de captures DHCP, DNS, ARP, ICMP et TCP avec Wireshark, filtres d’affichage et interprétation des échanges." data-en="Analysed DHCP, DNS, ARP, ICMP and TCP captures with Wireshark, display filters and packet interpretation.">Étude de captures DHCP, DNS, ARP, ICMP et TCP avec Wireshark, filtres d’affichage et interprétation des échanges.</p></div><span class="practice-arrow" aria-hidden="true">↗</span></article>
-          <article class="practice-card reveal"><span class="practice-index" aria-hidden="true"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="4" width="26" height="19" rx="3"/><path d="M9 28h14M16 23v5M8 10h16M8 15h9"/></svg></span><div class="practice-body"><span class="practice-num" data-fr="DÉVELOPPEMENT &amp; AUTOMATISATION" data-en="DEVELOPMENT &amp; AUTOMATION">DÉVELOPPEMENT &amp; AUTOMATISATION</span><h3 data-fr="Outils et applications" data-en="Tools & applications">Outils et applications</h3><p data-fr="Développement de sites web et d’un prototype Node.js/SQLite, avec scripts PowerShell documentés et validation en mode simulation lorsque nécessaire." data-en="Developed websites and a Node.js/SQLite prototype, alongside documented PowerShell scripts and simulated validation where appropriate.">Développement de sites web et d’un prototype Node.js/SQLite, avec scripts PowerShell documentés et validation en mode simulation lorsque nécessaire.</p></div><span class="practice-arrow" aria-hidden="true">↗</span></article>
         </div>
       </div>
     </section>
@@ -974,10 +808,6 @@ footer{background:#080706;border-color:#302719}
           <p class="section-desc" data-fr="Compétences travaillées en formation et dans mes projets. Je distingue les bases théoriques, les manipulations en laboratoire et les réalisations effectivement testées." data-en="Skills developed through education and projects. I distinguish between theoretical foundations, lab practice and work that has been directly tested.">Compétences développées en formation et à travers les projets. Le niveau de maîtrise varie selon les technologies et les environnements pratiqués.</p>
         </div>
         <div class="skills-grid">
-          <article class="skill reveal"><div class="skill-symbol skill-symbol--1" aria-hidden="true"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5a13 13 0 0 0-7 24v5h14v-5a13 13 0 0 0-7-24Z"/><path d="M15 16h10M15 21h7M16 28h8"/></svg></div><div class="skill-index" data-fr="01 — SUPPORT" data-en="01 — SUPPORT">01 — SUPPORT</div><h3 data-fr="Support informatique" data-en="IT Support">Support informatique</h3><ul><li data-fr="Diagnostic Windows 10/11" data-en="Windows 10/11 troubleshooting">Diagnostic Windows 10/11</li><li data-fr="Assistance aux utilisateurs" data-en="User assistance">Assistance aux utilisateurs</li><li data-fr="Gestion des tickets et des accès" data-en="Ticket and access management">Gestion des tickets et des accès</li><li data-fr="Suivi et documentation" data-en="Follow-up and documentation">Suivi et documentation</li></ul></article>
-          <article class="skill reveal"><div class="skill-symbol skill-symbol--2" aria-hidden="true"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="15" y="4" width="10" height="8" rx="2"/><rect x="4" y="28" width="10" height="8" rx="2"/><rect x="26" y="28" width="10" height="8" rx="2"/><path d="M20 12v8M9 28v-8h22v8M31 28v-8"/></svg></div><div class="skill-index" data-fr="02 — RÉSEAUX" data-en="02 — NETWORKING">02 — RÉSEAUX</div><h3 data-fr="Réseaux et dépannage" data-en="Networking & Troubleshooting">Réseaux et dépannage</h3><ul><li>LAN, Wi-Fi et TCP/IP</li><li data-fr="VLAN, routage et adressage IP" data-en="VLANs, routing and IP addressing">VLAN, routage et adressage IP</li><li>DHCP, DNS et ARP</li><li data-fr="Analyse avec Wireshark" data-en="Wireshark analysis">Analyse avec Wireshark</li></ul></article>
-          <article class="skill reveal"><div class="skill-symbol skill-symbol--3" aria-hidden="true"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="7" width="30" height="26" rx="4"/><path d="M11 15h18M11 21h10M11 27h14"/></svg></div><div class="skill-index" data-fr="03 — SYSTÈMES" data-en="03 — SYSTEMS">03 — SYSTÈMES</div><h3 data-fr="Systèmes & automatisation" data-en="Systems & Automation">Systèmes & automatisation</h3><ul><li data-fr="Notions de Windows Server" data-en="Windows Server fundamentals">Notions de Windows Server</li><li data-fr="Concepts Active Directory et GPO" data-en="Active Directory and Group Policy concepts">Concepts Active Directory et GPO</li><li data-fr="PowerShell (bases)" data-en="PowerShell (fundamentals)">PowerShell (bases)</li><li data-fr="Documentation d’infrastructure" data-en="Infrastructure documentation">Documentation d’infrastructure</li></ul></article>
-          <article class="skill reveal"><div class="skill-symbol skill-symbol--4" aria-hidden="true"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="6" width="32" height="23" rx="3"/><path d="M13 35h14M20 29v6M10 12h20M10 18h11"/></svg></div><div class="skill-index" data-fr="04 — WEB" data-en="04 — WEB">04 — WEB</div><h3 data-fr="Développement web" data-en="Web Development">Développement web</h3><ul><li>HTML5, CSS3 et JavaScript</li><li>Node.js et Express</li><li>SQL et SQLite</li><li>Git et GitHub</li></ul></article>
         </div>
       </div>
     </section>
@@ -985,7 +815,6 @@ footer{background:#080706;border-color:#302719}
     <section class="section section-soft" id="github">
       <div class="container">
         <div class="github-panel reveal">
-          <div class="github-copy"><div class="github-icon"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 16c-3 .9-3-1.5-4-2m8 4v-2.1c0-.7.1-1.2-.4-1.7 2.8-.3 5.7-1.4 5.7-6.2a4.8 4.8 0 0 0-1.3-3.3 4.4 4.4 0 0 0-.1-3.3s-1.1-.3-3.5 1.3a12 12 0 0 0-6.4 0C3.6 1.1 2.5 1.4 2.5 1.4a4.4 4.4 0 0 0-.1 3.3A4.8 4.8 0 0 0 1.1 8c0 4.8 2.9 5.9 5.7 6.2-.4.4-.5.9-.5 1.7V18"/></svg></div><div><strong data-fr="Mes dépôts GitHub" data-en="My GitHub repositories">Mes dépôts GitHub</strong><span id="github-status" data-fr="Chargement des dépôts publics…" data-en="Loading public repositories…">Chargement des dépôts publics…</span></div></div>
           <div class="github-stats"><div class="github-stat"><strong id="repo-count">—</strong><span data-fr="Dépôts publics" data-en="Public repositories">Dépôts publics</span></div><div class="github-stat"><strong id="project-count">5</strong><span data-fr="Projets présentés" data-en="Featured projects">Projets présentés</span></div></div>
           <a class="btn btn-primary" href="https://github.com/Medalitijani" target="_blank" rel="noopener" data-fr="Voir mon GitHub ↗" data-en="Visit my GitHub ↗">Voir mon GitHub ↗</a>
         </div>
@@ -995,12 +824,10 @@ footer{background:#080706;border-color:#302719}
     <section class="section contact" id="contact">
       <div class="container contact-grid">
         <div class="reveal"><div class="section-kicker" data-fr="05 / CONTACT" data-en="05 / CONTACT">05 / CONTACT</div><h2 class="section-title" data-fr="Un projet ou une opportunité ?<br><em>Parlons-en.</em>" data-en="A project or an opportunity?<br><em>Let’s talk.</em>">Un projet ou une opportunité ?<br><em>Parlons-en.</em></h2><p class="section-desc" data-fr="Je recherche une opportunité en administration systèmes et réseaux, support informatique ou exploitation IT. Je suis disponible pour échanger sur mes projets, mon parcours et la manière dont je peux contribuer à une équipe technique." data-en="I am looking for an opportunity in systems and network administration, IT support or IT operations. Feel free to contact me to discuss my projects, background and how I could contribute to a technical team.">Je recherche une opportunité dans un environnement informatique polyvalent : support utilisateurs, réseaux, systèmes ou développement web. Vous pouvez me contacter par e-mail ou consulter mes projets sur GitHub.</p></div>
-        <div class="contact-actions reveal"><a class="btn btn-primary" href="mailto:mohamedalitijanii@gmail.com"><span class="ui-icon" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="4" width="15" height="12" rx="2"/><path d="m3.5 6 6.5 5 6.5-5"/></svg></span><span data-fr="Écrire un e-mail" data-en="Send an email">Écrire un e-mail</span><span class="ui-icon" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 4l6 6-6 6"/></svg></span></a><button class="btn copy-email" id="copy-email" type="button"><span class="ui-icon" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M13 7V4a1.5 1.5 0 0 0-1.5-1.5h-7A1.5 1.5 0 0 0 3 4v7A1.5 1.5 0 0 0 4.5 12.5H7"/></svg></span><span data-fr="Copier l’adresse e-mail" data-en="Copy email address">Copier l’adresse e-mail</span></button><a class="btn" href="https://github.com/Medalitijani" target="_blank" rel="noopener"><span class="ui-icon" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 16c-3 .9-3-1.5-4-2m8 4v-2.1c0-.7.1-1.2-.4-1.7 2.8-.3 5.7-1.4 5.7-6.2a4.8 4.8 0 0 0-1.3-3.3 4.4 4.4 0 0 0-.1-3.3s-1.1-.3-3.5 1.3a12 12 0 0 0-6.4 0C3.6 1.1 2.5 1.4 2.5 1.4a4.4 4.4 0 0 0-.1 3.3A4.8 4.8 0 0 0 1.1 8c0 4.8 2.9 5.9 5.7 6.2-.4.4-.5.9-.5 1.7V18"/></svg></span><span>GitHub</span><span class="ui-icon" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 4l6 6-6 6"/></svg></span></a><a class="btn" href="https://www.linkedin.com/in/mohamed-ali-tijani-0ab3a236b/" target="_blank" rel="noopener"><span class="ui-icon" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7v9M4 4.2v.1M8 16V7h3v1.3A3.2 3.2 0 0 1 14 6.8c2.2 0 3 1.4 3 3.7V16M8 10.2c0-1.8 1.2-3.4 3.1-3.4"/></svg></span><span>LinkedIn</span><span class="ui-icon" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 4l6 6-6 6"/></svg></span></a><p class="action-feedback" id="action-feedback" role="status" aria-live="polite"></p></div>
       </div>
     </section>
   </main>
 
-  <footer><div class="container footer-inner"><span>© 2026 Mohamed Ali Tijani · Tunis</span><div class="footer-links"><a href="https://github.com/Medalitijani" target="_blank" rel="noopener"><span class="ui-icon" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 16c-3 .9-3-1.5-4-2m8 4v-2.1c0-.7.1-1.2-.4-1.7 2.8-.3 5.7-1.4 5.7-6.2a4.8 4.8 0 0 0-1.3-3.3 4.4 4.4 0 0 0-.1-3.3s-1.1-.3-3.5 1.3a12 12 0 0 0-6.4 0C3.6 1.1 2.5 1.4 2.5 1.4a4.4 4.4 0 0 0-.1 3.3A4.8 4.8 0 0 0 1.1 8c0 4.8 2.9 5.9 5.7 6.2-.4.4-.5.9-.5 1.7V18"/></svg></span>GitHub</a><a href="https://www.linkedin.com/in/mohamed-ali-tijani-0ab3a236b/" target="_blank" rel="noopener"><span class="ui-icon" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7v9M4 4.2v.1M8 16V7h3v1.3A3.2 3.2 0 0 1 14 6.8c2.2 0 3 1.4 3 3.7V16M8 10.2c0-1.8 1.2-3.4 3.1-3.4"/></svg></span>LinkedIn</a><a href="./cv.html"><span class="ui-icon" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5h7l4 4v11H5zM12 2.5v4h4M8 11h5M8 14h5"/></svg></span><span data-fr="CV" data-en="Resume">CV</span></a></div><span data-fr="Portfolio personnel — support informatique, systèmes et réseaux." data-en="Personal portfolio — IT support, systems and networking.">Réalisé avec curiosité et persévérance.</span></div></footer>
   <button class="back-to-top" id="back-to-top" type="button" aria-label="Retour en haut" title="Retour en haut">↑</button>
 
   <script>
@@ -1290,35 +1117,7 @@ footer{background:#080706;border-color:#302719}
 </script>
 
 
-<script>
-(() => {
-  const desk = document.querySelector(".workbench");
-  if (!desk) return;
-  const tabs = [...desk.querySelectorAll("[data-wb-tab]")];
-  const views = [...desk.querySelectorAll("[data-wb-view]")];
-  tabs.forEach(tab => tab.addEventListener("click", () => {
-    const selected = tab.dataset.wbTab;
-    tabs.forEach(item => {
-      const active = item === tab;
-      item.classList.toggle("is-selected", active);
-      item.setAttribute("aria-selected", String(active));
-      item.tabIndex = active ? 0 : -1;
-    });
-    views.forEach(view => {
-      const active = view.dataset.wbView === selected;
-      view.hidden = !active;
-      view.classList.toggle("is-visible", active);
-    });
-  }));
-  tabs.forEach((tab,index) => tab.addEventListener("keydown", event => {
-    if (!["ArrowLeft","ArrowRight"].includes(event.key)) return;
-    event.preventDefault();
-    const next = (index + (event.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length;
-    tabs[next].focus();
-    tabs[next].click();
-  }));
-})();
-</script>
+<script>(()=>{const p=document.querySelector(".portrait-composition");if(!p||!window.matchMedia("(pointer:fine)").matches||window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;p.addEventListener("pointermove",e=>{const r=p.getBoundingClientRect();p.style.setProperty("--portrait-x",((e.clientX-r.left)/r.width-.5)*7+"px");p.style.setProperty("--portrait-y",((e.clientY-r.top)/r.height-.5)*7+"px")});p.addEventListener("pointerleave",()=>{p.style.setProperty("--portrait-x","0px");p.style.setProperty("--portrait-y","0px")})})();</script>
 
 </body>
 </html>
