@@ -689,6 +689,83 @@ footer { background:#090908; border-color:#302b20; }
  .wb-wire-flow { animation:none; }.wb-view { animation:none; }
 }
 
+  
+/* ART DIRECTION — editorial technical fieldbook */
+:root{--bg:#0b0a08;--surface:#14120e;--surface-raised:#1d1912;--text:#f1eadb;--muted:#b3a995;--subtle:#82765f;--line:#3c3324;--accent:#b99552;--accent-strong:#e0c58e;--content:1220px;--radius:2px;--shadow:0 24px 70px rgba(0,0,0,.42)}
+body{background:#0b0a08;color:#f1eadb}
+.header{background:rgba(11,10,8,.94);border-color:#302719}
+.brand-mark{border-color:#70572e;color:#e0c58e}
+.nav-links a:hover,.nav-links a.active{color:#e0c58e}
+.nav-links .nav-cta:hover{border-color:#b99552;background:#15120d}
+.language button[aria-pressed=true]{background:#b99552;color:#100d08}
+.hero{background:radial-gradient(ellipse at 82% 44%,rgba(185,149,82,.105),transparent 37%),linear-gradient(115deg,#0b0a08 0%,#100e0a 58%,#151108 100%);border-color:#3c3324}
+.hero-grid{grid-template-columns:minmax(0,.88fr) minmax(500px,1.12fr);gap:46px;padding-block:76px 82px}
+.hero h1{font-size:clamp(3.2rem,5vw,4.7rem);line-height:1.02;letter-spacing:-.065em}
+.hero h1 span,.section-title em,.about-statement span{color:#d4b574}
+.hero-role{color:#d7c39a;letter-spacing:.015em}
+.hero-copy{font-size:.88rem;max-width:540px}
+.eyebrow,.section-kicker{color:#b99552;letter-spacing:.17em}
+.btn{border-radius:2px;border-color:#55452b}
+.btn-primary{background:#b99552;border-color:#b99552;color:#100d08}
+.btn-primary:hover{background:#e0c58e;border-color:#e0c58e}
+.availability i{background:#b99552;box-shadow:0 0 10px #b9955266}
+.fieldbook{position:relative;min-width:0;overflow:hidden;border:1px solid #71582f;background:#100e0a;box-shadow:0 32px 90px #0009,0 0 0 1px #b9955218;isolation:isolate}
+.fieldbook:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at var(--pointer-x,70%) var(--pointer-y,40%),#b995521b,transparent 55%)}
+.fieldbook-top,.fieldbook-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 19px;color:#9b8a6a;font-size:.57rem;font-weight:750;letter-spacing:.16em}
+.fieldbook-top{border-bottom:1px solid #3c3324}
+.fieldbook-mark{color:#e0c58e;font-size:.9rem;letter-spacing:.04em}.fieldbook-mark span{padding:0 5px;color:#8d7040}
+.fieldbook-tabs{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid #403522}
+.fieldbook-tabs .wb-tab{min-height:54px;border:0;border-right:1px solid #403522;border-bottom:2px solid transparent;background:transparent;color:#93856b;font-size:.7rem;letter-spacing:.02em}
+.fieldbook-tabs .wb-tab:last-child{border-right:0}
+.fieldbook-tabs .wb-tab>span:first-child{color:#b99552;font-size:.61rem}
+.fieldbook-tabs .wb-tab:hover,.fieldbook-tabs .wb-tab.is-selected{border-bottom-color:#d2ad67;background:#b9955210;color:#f0dfbd}
+.fieldbook-stage{position:relative;min-height:400px;padding:23px 22px 16px;background:linear-gradient(145deg,#15120d,#0e0c09 70%)}
+.fieldbook-stage:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;background:linear-gradient(90deg,transparent 49.9%,#b9955220 50%,transparent 50.1%)}
+.fieldbook-stage .wb-view[hidden]{display:none}
+.fieldbook-stage .wb-view{position:relative;min-height:355px;animation:field-in .5s cubic-bezier(.2,.7,.2,1) both}
+.fieldbook-index{position:absolute;top:-8px;right:2px;color:#b995521c;font-size:9rem;font-weight:800;line-height:1;letter-spacing:-.1em;pointer-events:none}
+.fieldbook-meta{position:relative;z-index:1;display:flex;justify-content:space-between;gap:12px;color:#b99552;font-size:.55rem;font-weight:750;letter-spacing:.15em}
+.fieldbook-art{position:relative;z-index:1;display:block;width:100%;height:auto;max-height:285px;margin:8px auto 0;overflow:visible}
+.fieldbook-art .field-line{stroke-dasharray:7 8;animation:field-flow 8s linear infinite}
+.fieldbook-caption{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:6px;padding-top:13px;border-top:1px solid #413623}
+.fieldbook-caption strong{color:#e7dbc4;font-size:.77rem;font-weight:600}
+.fieldbook-caption span{color:#9d8963;font-size:.55rem;font-weight:750;letter-spacing:.12em}
+.fieldbook-bottom{border-top:1px solid #3c3324;background:#0b0907}
+.fieldbook-bottom b{color:#e0c58e}
+@keyframes field-flow{to{stroke-dashoffset:-120}}
+@keyframes field-in{from{opacity:0;transform:translateY(9px) scale(.99)}to{opacity:1;transform:none}}
+section.section{padding:88px 0}
+.section-soft{background:#100e0a;border-color:#332a1c}
+.section-head{margin-bottom:38px}
+.section-title{font-size:clamp(2.15rem,4vw,3.2rem);letter-spacing:-.06em}
+.about-grid{gap:84px}
+.about-statement{font-size:clamp(1.8rem,2.8vw,2.5rem)}
+.edu,.practice-card,.project,.github-panel{border-radius:2px;border-color:#403522;background:#14110c}
+.edu small,.practice-num,.project-detail-item strong{color:#c5a15a}
+.project-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.project-featured{display:grid;grid-column:1/-1;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);min-height:360px}
+.project-featured .project-visual{min-height:100%;border-right:1px solid #403522;border-bottom:0}
+.project-visual{min-height:220px;background:radial-gradient(ellipse at 50% 50%,#b995521a,transparent 65%),#100e0a}
+.project-symbol{transform:scale(1.18);color:#d4b574}
+.project-symbol svg{filter:drop-shadow(0 0 22px #b9955230)}
+.project-content{padding:24px}
+.project h3{font-size:1.15rem}
+.project p{font-size:.8rem}
+.project-details{background:#100e0a;border-color:#403522}
+.project:hover{border-color:#b99552;box-shadow:0 20px 55px #0008;transform:translateY(-5px)}
+.filter{border-radius:2px;border-color:#51432d}
+.filter[aria-pressed=true]{background:#b99552;border-color:#b99552;color:#100d08}
+.practice-card:hover,.github-panel:hover{border-color:#8b6b37}
+.skill-symbol,.practice-index,.github-icon{border-radius:2px;color:#c5a15a}
+.contact{background:radial-gradient(ellipse at 75% 45%,#b9955214,transparent 48%),#100e0a;border-color:#403522}
+.contact .section-title em{color:#d4b574}
+footer{background:#080706;border-color:#302719}
+.back-to-top{border-radius:2px;border-color:#806536;color:#e0c58e}
+@media(max-width:1050px){.hero-grid{grid-template-columns:1fr;gap:34px}.hero-grid>.reveal:first-child{max-width:760px}.fieldbook{width:100%}.fieldbook-stage{min-height:370px}}
+@media(max-width:700px){.hero-grid{padding-block:52px 58px}.hero h1{font-size:clamp(3rem,12vw,4.2rem)}.fieldbook-top,.fieldbook-bottom{padding-inline:12px;font-size:.48rem}.fieldbook-stage{min-height:315px;padding:18px 12px 12px}.fieldbook-stage .wb-view{min-height:280px}.fieldbook-index{font-size:6rem}.fieldbook-art{max-height:225px}.fieldbook-meta{font-size:.45rem}.fieldbook-caption strong{font-size:.65rem}.fieldbook-caption span{font-size:.46rem}.project-featured{grid-template-columns:1fr}.project-featured .project-visual{min-height:210px;border-right:0;border-bottom:1px solid #403522}.project-grid{grid-template-columns:1fr}.project-visual{min-height:190px}}
+@media(max-width:420px){.fieldbook-tabs .wb-tab{gap:5px;font-size:.57rem}.fieldbook-stage{min-height:280px}.fieldbook-stage .wb-view{min-height:245px}.fieldbook-art{max-height:190px}.fieldbook-meta{letter-spacing:.08em}.fieldbook-caption{align-items:flex-start;flex-direction:column;gap:5px}}
+@media(prefers-reduced-motion:reduce){.fieldbook-stage .wb-view,.fieldbook-art .field-line{animation:none}}
+
   </style>
 </head>
 <body>
@@ -733,52 +810,58 @@ footer { background:#090908; border-color:#302b20; }
           </div>
           <p class="availability"><i></i><span data-fr="Ouvert aux opportunités en administration systèmes et réseaux, support IT et exploitation informatique" data-en="Open to opportunities in systems and network administration, IT support and IT operations">Ouvert aux opportunités en administration systèmes et réseaux, support IT et exploitation informatique</span></p>
         </div>
-        <div class="workbench reveal" aria-label="Interactive IT operations workspace">
-          <div class="wb-head">
-            <div class="wb-brand"><span class="wb-mark">MT</span><span><strong>OPERATIONS DESK</strong><small>PERSONAL IT LAB / PORTFOLIO</small></span></div>
-            <span class="wb-session"><i></i> DEMO ENVIRONMENT</span>
-          </div>
-          <div class="wb-toolbar">
-            <span class="wb-path">WORKSPACE <b>/</b> OVERVIEW</span>
-            <span class="wb-clock">IT FIELD NOTES&nbsp; — &nbsp;TUNIS</span>
-          </div>
-          <div class="wb-tabs" role="tablist" aria-label="Explore IT disciplines">
-            <button class="wb-tab is-selected" type="button" role="tab" aria-selected="true" data-wb-tab="network"><span>01</span><span data-fr="Réseaux" data-en="Network">Réseaux</span></button>
+        <div class="workbench reveal fieldbook" aria-label="Interactive selected project studies">
+          <div class="fieldbook-top"><span>SELECTED WORK / 2026</span><span class="fieldbook-mark">MAT<span>—</span>IT</span><span>01 — 03</span></div>
+          <div class="fieldbook-tabs" role="tablist" aria-label="Choose a project study">
+            <button class="wb-tab is-selected" type="button" role="tab" aria-selected="true" data-wb-tab="network"><span>01</span><span data-fr="Infrastructure" data-en="Infrastructure">Infrastructure</span></button>
             <button class="wb-tab" type="button" role="tab" aria-selected="false" data-wb-tab="systems"><span>02</span><span data-fr="Systèmes" data-en="Systems">Systèmes</span></button>
-            <button class="wb-tab" type="button" role="tab" aria-selected="false" data-wb-tab="support"><span>03</span><span data-fr="Support" data-en="Helpdesk">Support</span></button>
+            <button class="wb-tab" type="button" role="tab" aria-selected="false" data-wb-tab="support"><span>03</span><span data-fr="Support IT" data-en="IT Support">Support IT</span></button>
           </div>
-          <div class="wb-content">
+          <div class="fieldbook-stage">
             <section class="wb-view is-visible" data-wb-view="network" role="tabpanel">
-              <div class="wb-view-head"><div><span class="wb-overline">NETWORK / TOPOLOGY</span><h3 data-fr="Infrastructure réseau" data-en="Network infrastructure">Infrastructure réseau</h3></div><span class="wb-tag">VLAN · TCP/IP</span></div>
-              <div class="wb-network">
-                <svg viewBox="0 0 540 210" aria-hidden="true"><path d="M270 35V78M270 78L100 142M270 78L270 142M270 78L440 142M100 142H440" class="wb-wire"/><path d="M270 35V78L100 142M270 78V142M270 78L440 142" class="wb-wire wb-wire-flow"/></svg>
-                <div class="wb-device wb-gateway"><span class="wb-device-icon">⌁</span><b>GATEWAY</b><small>192.168.1.1</small></div>
-                <div class="wb-device wb-switch"><span class="wb-device-icon">▤</span><b>CORE SWITCH</b><small>802.1Q</small></div>
-                <div class="wb-device wb-vlan wb-vlan-a"><span class="wb-device-icon">◫</span><b>VLAN 10</b><small>STAFF</small></div>
-                <div class="wb-device wb-vlan wb-vlan-b"><span class="wb-device-icon">◫</span><b>VLAN 20</b><small>MANAGEMENT</small></div>
-                <div class="wb-device wb-vlan wb-vlan-c"><span class="wb-device-icon">◫</span><b>VLAN 30</b><small>GUEST</small></div>
-              </div>
-              <div class="wb-footline"><span><i class="wb-dot"></i> <span data-fr="Schéma de laboratoire" data-en="Lab topology">Schéma de laboratoire</span></span><span>SEGMENTATION / DHCP / ACL</span></div>
+              <div class="fieldbook-index">01</div>
+              <div class="fieldbook-meta"><span>NETWORK ENGINEERING</span><span>VLAN / 802.1Q / ACL</span></div>
+              <svg class="fieldbook-art network-art" viewBox="0 0 620 360" role="img" aria-label="Abstract network infrastructure diagram">
+                <defs><pattern id="netgrid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b99552" stroke-opacity=".13" stroke-width=".7"/></pattern></defs>
+                <rect width="620" height="360" fill="url(#netgrid)"/>
+                <g fill="none" stroke="#c5a15a" stroke-width="1.4"><path class="field-line" d="M310 70V142M310 142L112 246M310 142V246M310 142L508 246"/><path d="M112 246H508" stroke-opacity=".25"/></g>
+                <g fill="#15120d" stroke="#c5a15a" stroke-width="1.2"><rect x="255" y="28" width="110" height="54"/><rect x="246" y="126" width="128" height="56"/><rect x="48" y="228" width="128" height="58"/><rect x="246" y="228" width="128" height="58"/><rect x="444" y="228" width="128" height="58"/></g>
+                <g fill="#e7d7b7" font-family="Arial,sans-serif" text-anchor="middle"><text x="310" y="51" font-size="10" letter-spacing="2">GATEWAY</text><text x="310" y="66" font-size="9" fill="#b99552">192.168.1.1</text><text x="310" y="150" font-size="11" letter-spacing="2">CORE SWITCH</text><text x="310" y="166" font-size="9" fill="#b99552">802.1Q TRUNK</text><text x="112" y="252" font-size="11">VLAN 10</text><text x="112" y="269" font-size="9" fill="#b99552">STAFF</text><text x="310" y="252" font-size="11">VLAN 20</text><text x="310" y="269" font-size="9" fill="#b99552">MANAGEMENT</text><text x="508" y="252" font-size="11">VLAN 30</text><text x="508" y="269" font-size="9" fill="#b99552">GUEST</text></g>
+                <g fill="#c5a15a"><circle cx="310" cy="142" r="3"/><circle cx="112" cy="246" r="3"/><circle cx="310" cy="246" r="3"/><circle cx="508" cy="246" r="3"/></g>
+                <text x="20" y="337" fill="#8d8068" font-size="9" letter-spacing="2">SMALL BUSINESS NETWORK / 20 USERS</text>
+              </svg>
+              <div class="fieldbook-caption"><strong>Designing a segmented business network.</strong><span>01 / NETWORK</span></div>
             </section>
             <section class="wb-view" data-wb-view="systems" role="tabpanel" hidden>
-              <div class="wb-view-head"><div><span class="wb-overline">SYSTEMS / WINDOWS</span><h3 data-fr="Environnement systèmes" data-en="Systems environment">Environnement systèmes</h3></div><span class="wb-tag">WINDOWS / AD</span></div>
-              <div class="wb-server-layout">
-                <div class="wb-rack"><div class="wb-rack-unit"><i></i><b>DC-01</b><span>ACTIVE DIRECTORY</span><em>READY</em></div><div class="wb-rack-unit"><i></i><b>FS-01</b><span>FILE SERVICES</span><em>READY</em></div><div class="wb-rack-unit"><i></i><b>DHCP-01</b><span>IP ADDRESSING</span><em>READY</em></div></div>
-                <div class="wb-system-notes"><span class="wb-overline">ADMINISTRATION NOTES</span><p><b>01</b> Group Policy &amp; security</p><p><b>02</b> User and group management</p><p><b>03</b> DHCP scope configuration</p><p><b>04</b> PowerShell routines</p></div>
-              </div>
-              <div class="wb-footline"><span><i class="wb-dot"></i> <span data-fr="Environnement de démonstration" data-en="Demonstration environment">Environnement de démonstration</span></span><span>AD DS / GPO / POWERSHELL</span></div>
+              <div class="fieldbook-index">02</div>
+              <div class="fieldbook-meta"><span>SYSTEMS ADMINISTRATION</span><span>WINDOWS / AD / POWERSHELL</span></div>
+              <svg class="fieldbook-art systems-art" viewBox="0 0 620 360" role="img" aria-label="Technical server rack illustration">
+                <defs><pattern id="sysgrid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b99552" stroke-opacity=".13" stroke-width=".7"/></pattern></defs><rect width="620" height="360" fill="url(#sysgrid)"/>
+                <g transform="translate(166 38)" stroke="#c5a15a" fill="#15120d"><rect x="0" y="0" width="288" height="276"/><rect x="17" y="18" width="254" height="65"/><rect x="17" y="103" width="254" height="65"/><rect x="17" y="188" width="254" height="65"/></g>
+                <g fill="#c5a15a"><circle cx="205" cy="88" r="4"/><circle cx="205" cy="173" r="4"/><circle cx="205" cy="258" r="4"/></g>
+                <g fill="#e7d7b7" font-family="Arial,sans-serif"><text x="224" y="68" font-size="12" letter-spacing="2">DIRECTORY SERVICES</text><text x="224" y="153" font-size="12" letter-spacing="2">GROUP POLICY</text><text x="224" y="238" font-size="12" letter-spacing="2">AUTOMATION</text><text x="224" y="82" font-size="9" fill="#b99552">USERS / GROUPS / OU</text><text x="224" y="167" font-size="9" fill="#b99552">BASELINE / SECURITY</text><text x="224" y="252" font-size="9" fill="#b99552">POWERSHELL / TASKS</text></g>
+                <g fill="none" stroke="#c5a15a" stroke-opacity=".6"><path d="M454 70h78v210h-78M166 70H92v210h74" stroke-dasharray="3 6"/></g>
+                <text x="20" y="337" fill="#8d8068" font-size="9" letter-spacing="2">DOCUMENTED LAB / WINDOWS ENVIRONMENT</text>
+              </svg>
+              <div class="fieldbook-caption"><strong>Structuring a reliable Windows environment.</strong><span>02 / SYSTEMS</span></div>
             </section>
             <section class="wb-view" data-wb-view="support" role="tabpanel" hidden>
-              <div class="wb-view-head"><div><span class="wb-overline">SERVICE DESK / QUEUE</span><h3 data-fr="Suivi des demandes" data-en="Support request queue">Suivi des demandes</h3></div><span class="wb-tag">HELPDESK APP</span></div>
-              <div class="wb-ticket-list">
-                <div class="wb-ticket"><span class="wb-ticket-id">#024</span><span><b data-fr="Accès au compte utilisateur" data-en="User account access">Accès au compte utilisateur</b><small>ACCOUNT / ACCESS</small></span><em class="wb-state state-open">OPEN</em></div>
-                <div class="wb-ticket"><span class="wb-ticket-id">#023</span><span><b data-fr="Diagnostic de connectivité" data-en="Connectivity diagnosis">Diagnostic de connectivité</b><small>NETWORK</small></span><em class="wb-state state-progress">IN PROGRESS</em></div>
-                <div class="wb-ticket"><span class="wb-ticket-id">#022</span><span><b data-fr="Configuration de messagerie" data-en="Email configuration">Configuration de messagerie</b><small>SOFTWARE</small></span><em class="wb-state state-done">RESOLVED</em></div>
-              </div>
-              <div class="wb-footline"><span><i class="wb-dot"></i> <span data-fr="Exemples d’interface — données fictives" data-en="Interface examples — sample data">Exemples d’interface — données fictives</span></span><span>TRIAGE / PRIORITY / RESOLUTION</span></div>
+              <div class="fieldbook-index">03</div>
+              <div class="fieldbook-meta"><span>IT SERVICE MANAGEMENT</span><span>INCIDENT / REQUEST / RESOLUTION</span></div>
+              <svg class="fieldbook-art support-art" viewBox="0 0 620 360" role="img" aria-label="Helpdesk ticket workflow illustration">
+                <defs><pattern id="supgrid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b99552" stroke-opacity=".13" stroke-width=".7"/></pattern></defs><rect width="620" height="360" fill="url(#supgrid)"/>
+                <g fill="#15120d" stroke="#c5a15a"><rect x="34" y="72" width="154" height="194"/><rect x="233" y="72" width="154" height="194"/><rect x="432" y="72" width="154" height="194"/></g>
+                <g fill="#e7d7b7" font-family="Arial,sans-serif" text-anchor="middle"><text x="111" y="105" font-size="11" letter-spacing="2">01 / REQUEST</text><text x="310" y="105" font-size="11" letter-spacing="2">02 / ASSIGN</text><text x="509" y="105" font-size="11" letter-spacing="2">03 / RESOLVE</text></g>
+                <g stroke="#b99552" stroke-width="1.2" fill="none"><path d="M188 168h45m-8-7 8 7-8 7M387 168h45m-8-7 8 7-8 7"/></g>
+                <g fill="#8d8068"><rect x="59" y="126" width="104" height="5"/><rect x="59" y="143" width="76" height="5"/><rect x="258" y="126" width="104" height="5"/><rect x="258" y="143" width="76" height="5"/><rect x="457" y="126" width="104" height="5"/><rect x="457" y="143" width="76" height="5"/></g>
+                <g fill="#c5a15a"><rect x="59" y="192" width="104" height="24"/><rect x="258" y="192" width="104" height="24"/><rect x="457" y="192" width="104" height="24"/></g>
+                <g fill="#15120d" font-family="Arial,sans-serif" text-anchor="middle" font-size="9"><text x="111" y="208">OPEN</text><text x="310" y="208">IN PROGRESS</text><text x="509" y="208">RESOLVED</text></g>
+                <text x="20" y="337" fill="#8d8068" font-size="9" letter-spacing="2">HELPDESK WORKFLOW / ROLE-BASED ACCESS</text>
+              </svg>
+              <div class="fieldbook-caption"><strong>Making IT support measurable and traceable.</strong><span>03 / SERVICE DESK</span></div>
             </section>
           </div>
-          <div class="wb-bottom"><span>MOHAMED ALI TIJANI <b>·</b> IT SUPPORT &amp; SYSTEMS</span><span>WORKSPACE <strong>01—03</strong></span></div>
+          <div class="fieldbook-bottom"><span>FIELD NOTES / TUNIS, TN</span><span>EXPLORE THE STUDIES <b>↗</b></span></div>
         </div>
       </div>
     </section>
