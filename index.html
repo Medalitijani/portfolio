@@ -222,6 +222,55 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .reveal { opacity: 1; transform: none; }
 }
 
+  
+/* Interactive refresh — motion is intentionally restrained and respects accessibility settings. */
+.hero { isolation: isolate; }
+.hero::before {
+  content: ""; position: absolute; z-index: -1; inset: -22% -8% auto auto;
+  width: min(72vw, 820px); aspect-ratio: 1; border-radius: 50%;
+  background: radial-gradient(circle, rgba(140,169,194,.12), rgba(140,169,194,.035) 42%, transparent 70%);
+  pointer-events: none; animation: hero-drift 16s ease-in-out infinite alternate;
+}
+.hero::after {
+  content: ""; position: absolute; z-index: -1; inset: 0; pointer-events: none; opacity: .16;
+  background-image: linear-gradient(rgba(140,169,194,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(140,169,194,.08) 1px, transparent 1px);
+  background-size: 54px 54px; mask-image: linear-gradient(90deg, transparent 18%, #000 100%);
+}
+.hero h1 { text-wrap: balance; }
+.hero h1 span { display: inline-block; animation: accent-pulse 4.8s ease-in-out infinite; }
+.portrait-frame { transition: transform .35s cubic-bezier(.2,.75,.25,1), box-shadow .35s ease, border-color .35s ease; }
+.portrait-wrap:hover .portrait-frame { border-color: var(--accent); box-shadow: 0 22px 55px rgba(0,0,0,.34), 0 0 34px rgba(140,169,194,.09); }
+.portrait-note { transition: transform .25s ease, border-color .25s ease; }
+.portrait-wrap:hover .portrait-note { transform: translateY(-4px); border-color: var(--accent); }
+.project { position: relative; isolation: isolate; }
+.project::after {
+  content: ""; position: absolute; z-index: -1; inset: 0; border-radius: inherit;
+  background: radial-gradient(420px circle at var(--pointer-x,50%) var(--pointer-y,50%), rgba(140,169,194,.10), transparent 42%);
+  opacity: 0; transition: opacity .25s ease; pointer-events: none;
+}
+.project:hover::after { opacity: 1; }
+.project-visual { position: relative; }
+.project-symbol svg { transition: transform .35s cubic-bezier(.2,.75,.25,1), filter .35s ease; }
+.project:hover .project-symbol svg { transform: translateY(-5px) scale(1.045); filter: drop-shadow(0 8px 16px rgba(140,169,194,.16)); }
+.project.filter-enter { animation: project-enter .34s cubic-bezier(.2,.75,.25,1) both; }
+.project-details { transition: border-color .2s ease, background .2s ease; }
+.project-details[open] { border-color: rgba(140,169,194,.58); background: #171e24; }
+.practice-card, .skill { transition: transform .25s ease, border-color .25s ease, background .25s ease; }
+.practice-card:hover { transform: translateY(-3px); border-color: var(--accent); background: #1a2229; }
+.skill:hover { transform: translateY(-3px); }
+.skill:hover .skill-symbol { border-color: var(--accent); background: var(--surface-raised); }
+.github-panel { transition: border-color .25s ease, transform .25s ease; }
+.github-panel:hover { transform: translateY(-2px); border-color: rgba(140,169,194,.65); }
+.btn-primary { box-shadow: 0 5px 18px rgba(140,169,194,.10); }
+.btn-primary:hover { box-shadow: 0 8px 24px rgba(140,169,194,.18); }
+@keyframes hero-drift { from { transform: translate3d(0,-2%,0) scale(.96); } to { transform: translate3d(-5%,5%,0) scale(1.06); } }
+@keyframes accent-pulse { 0%,100% { opacity: 1; } 50% { opacity: .62; } }
+@keyframes project-enter { from { opacity: .45; transform: translateY(8px) scale(.99); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@media (prefers-reduced-motion: reduce) {
+  .hero::before, .hero h1 span { animation: none !important; }
+  .project.filter-enter { animation: none !important; }
+}
+
   </style>
 </head>
 <body>
